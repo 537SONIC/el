@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-11-27",
-    "commit": "d9e97d01940da7ab74ce0ba9ab71f7c28f508cbc",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/d9e97d01940da7ab74ce0ba9ab71f7c28f508cbc",
-    "message": "Add terracotta face pinch lab guide, interactive PixiJS stage, and Works entry",
-    "summary_zh": "作品索引 455→459 項；11 月 27 日共新增 Altana 與 iPub 兩項步行個案播放、Python 手繪動畫指南及唐代仕女陶俑捏臉小教室。"
+    "date": "2026-11-29",
+    "commit": "dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd",
+    "message": "Add 水墨行舟 Ink River Voyage page, playable game, and Works entry",
+    "summary_zh": "作品索引 459→460 項；新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉，既有項目未改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "531707e98c480139350ec032e2ee6c85bf3b8983",
-      "bytes": 2620919,
-      "lines": 42875,
-      "item_count": 459
+      "blob_sha": "239e1fef5b2515cc8048dbda55d7209a0c244f3f",
+      "bytes": 2625188,
+      "lines": 42976,
+      "item_count": 460
     }
   ],
   "history": [
@@ -738,10 +738,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/d9e97d01940da7ab74ce0ba9ab71f7c28f508cbc"
         }
       ]
+    },
+    {
+      "checked_at": "2026-11-29T07:48:28+08:00",
+      "title": "水墨行舟清晨入列，九輪回饋也一起上船",
+      "summary": "作品索引由 459 項增至 460 項，新增 1、移除 0，既有項目未改動。新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉：一款舟人自行划船的水墨江南遊戲，場景包含四季、水市、石橋、渡船與岸上村民，配樂依季節或隨機種子即時合成，並提供中英文介面；頁面也整理專職代理分工、嚴格審查退回重改，以及 GLB 模型與程式生成如何分工的九輪回饋歷程。索引由 2,620,919 增至 2,625,188 bytes，行數由 42,875 增至 42,976。週日一早，作品索引沒有敲鑼打鼓，只是安靜多了一艘會自己往前划的船。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "531707e98c480139350ec032e2ee6c85bf3b8983",
+          "new_sha": "239e1fef5b2515cc8048dbda55d7209a0c244f3f",
+          "summary": "完整索引比對：459→460 項，新增 1、移除 0、既有項目改動 0。新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉，收錄水墨划船遊戲、季節／種子即時配樂、中英文介面與九輪回饋開發紀錄。檔案 2,620,919→2,625,188 bytes，42,875→42,976 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-11-28",
+    "captured_at": "2026-11-29",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -768,10 +783,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "531707e98c480139350ec032e2ee6c85bf3b8983",
-      "bytes": 2620919,
-      "lines": 42875,
-      "item_count": 459
+      "blob_sha": "239e1fef5b2515cc8048dbda55d7209a0c244f3f",
+      "bytes": 2625188,
+      "lines": 42976,
+      "item_count": 460
     },
     "ga4": {
       "property_name": "537sonic.cc",
