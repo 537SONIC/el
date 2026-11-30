@@ -6,10 +6,10 @@
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
     "date": "2026-11-29",
-    "commit": "dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd",
-    "message": "Add 水墨行舟 Ink River Voyage page, playable game, and Works entry",
-    "summary_zh": "作品索引 459→460 項；新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉，既有項目未改動。"
+    "commit": "4e63586f7bccb01f44825da9969329d89ff5ba67",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/4e63586f7bccb01f44825da9969329d89ff5ba67",
+    "message": "水墨行舟：重新換上生態版（慢是 Edge 未開硬體加速）",
+    "summary_zh": "作品索引 459→461 項；新增〈水墨行舟〉與〈莉莉逆風前行〉，沒有移除或既有項目欄位改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "239e1fef5b2515cc8048dbda55d7209a0c244f3f",
-      "bytes": 2625188,
-      "lines": 42976,
-      "item_count": 460
+      "blob_sha": "14cdb6ca7ebeda81c86da4fe967ab3addabb35e8",
+      "bytes": 2630298,
+      "lines": 43080,
+      "item_count": 461
     }
   ],
   "history": [
@@ -740,23 +740,23 @@
       ]
     },
     {
-      "checked_at": "2026-11-29T07:48:28+08:00",
-      "title": "水墨行舟清晨入列，九輪回饋也一起上船",
-      "summary": "作品索引由 459 項增至 460 項，新增 1、移除 0，既有項目未改動。新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉：一款舟人自行划船的水墨江南遊戲，場景包含四季、水市、石橋、渡船與岸上村民，配樂依季節或隨機種子即時合成，並提供中英文介面；頁面也整理專職代理分工、嚴格審查退回重改，以及 GLB 模型與程式生成如何分工的九輪回饋歷程。索引由 2,620,919 增至 2,625,188 bytes，行數由 42,875 增至 42,976。週日一早，作品索引沒有敲鑼打鼓，只是安靜多了一艘會自己往前划的船。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd",
+      "checked_at": "2026-11-29T22:32:57+08:00",
+      "title": "水墨行舟與莉莉逆風前行同日入列",
+      "summary": "作品索引由 459 項增至 461 項，新增 2、移除 0，既有項目未見欄位改動。新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉，收錄水墨划船遊戲、四季場景、即時配樂、中英文介面與九輪回饋紀錄；另新增〈莉莉逆風前行｜黃色小狗在風裡往前走的程式動畫，以及十個版本的校正方法〉，收錄 Canvas 動畫、即時合成配樂、十個製作版本、七項外觀檢查，以及中英韓文介面。索引由 2,620,919 增至 2,630,298 bytes，行數由 42,875 增至 43,080。嘖嘖，同一天先有一艘船，再來一隻逆風的小狗，索引倒是很平靜地一起收下了。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/4e63586f7bccb01f44825da9969329d89ff5ba67",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "531707e98c480139350ec032e2ee6c85bf3b8983",
-          "new_sha": "239e1fef5b2515cc8048dbda55d7209a0c244f3f",
-          "summary": "完整索引比對：459→460 項，新增 1、移除 0、既有項目改動 0。新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉，收錄水墨划船遊戲、季節／種子即時配樂、中英文介面與九輪回饋開發紀錄。檔案 2,620,919→2,625,188 bytes，42,875→42,976 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/dcf9f63388ccc272fba14ed1e0a5d85a444c0bbd"
+          "new_sha": "14cdb6ca7ebeda81c86da4fe967ab3addabb35e8",
+          "summary": "完整索引比對：459→461 項，新增 2、移除 0、既有項目改動 0。新增〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉與〈莉莉逆風前行｜黃色小狗在風裡往前走的程式動畫，以及十個版本的校正方法〉。檔案 2,620,919→2,630,298 bytes，42,875→43,080 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/4e63586f7bccb01f44825da9969329d89ff5ba67"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-11-29",
+    "captured_at": "2026-11-30",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -783,10 +783,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "239e1fef5b2515cc8048dbda55d7209a0c244f3f",
-      "bytes": 2625188,
-      "lines": 42976,
-      "item_count": 460
+      "blob_sha": "14cdb6ca7ebeda81c86da4fe967ab3addabb35e8",
+      "bytes": 2630298,
+      "lines": 43080,
+      "item_count": 461
     },
     "ga4": {
       "property_name": "537sonic.cc",
