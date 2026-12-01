@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-11-29",
-    "commit": "4e63586f7bccb01f44825da9969329d89ff5ba67",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/4e63586f7bccb01f44825da9969329d89ff5ba67",
-    "message": "水墨行舟：重新換上生態版（慢是 Edge 未開硬體加速）",
-    "summary_zh": "作品索引 459→461 項；新增〈水墨行舟〉與〈莉莉逆風前行〉，沒有移除或既有項目欄位改動。"
+    "date": "2026-11-30",
+    "commit": "6ab335a07e1e99f98e90ed989b1c87cf37d164f9",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/6ab335a07e1e99f98e90ed989b1c87cf37d164f9",
+    "message": "Add Cathay 12/2 supervisor AI workshop handout page and indexes",
+    "summary_zh": "作品索引 461→463 項；新增〈臺灣紙雕鐵道環島〉與〈預見 AI 分行：水墨行舟｜國泰世華初階主管 AI 工作坊講義（12/2）〉，沒有移除或既有項目欄位改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "14cdb6ca7ebeda81c86da4fe967ab3addabb35e8",
-      "bytes": 2630298,
-      "lines": 43080,
-      "item_count": 461
+      "blob_sha": "6ed221444ed6fc71d40f1069bb35aebaa4d5001f",
+      "bytes": 2643679,
+      "lines": 43345,
+      "item_count": 463
     }
   ],
   "history": [
@@ -753,10 +753,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/4e63586f7bccb01f44825da9969329d89ff5ba67"
         }
       ]
+    },
+    {
+      "checked_at": "2026-11-30T21:30:35+08:00",
+      "title": "紙雕鐵道繞臺一圈，主管工作坊講義也入列",
+      "summary": "作品索引由 461 項增至 463 項，新增 2、移除 0，既有項目未見欄位改動。新增〈臺灣紙雕鐵道環島｜193 站 3D 紙雕立體書與 AI 協作開發紀實〉，收錄 193 座臺鐵車站、7 種視角、15 組即時合成配樂、6 種對向列車，以及中英日三語版本；另新增〈預見 AI 分行：水墨行舟｜國泰世華初階主管 AI 工作坊講義（12/2）〉，收錄十個單元、HTML 與 AI 協作練習、風險資料分析及多種互動圖表。索引由 2,630,298 增至 2,643,679 bytes，行數由 43,080 增至 43,345。看起來晚上九點後索引連收兩件，一件繞臺一圈，一件準備隔天上課，事情總會自己挑個熱鬧的時段排隊。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/6ab335a07e1e99f98e90ed989b1c87cf37d164f9",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "14cdb6ca7ebeda81c86da4fe967ab3addabb35e8",
+          "new_sha": "6ed221444ed6fc71d40f1069bb35aebaa4d5001f",
+          "summary": "完整索引比對：461→463 項，新增 2、移除 0、既有項目改動 0。新增〈臺灣紙雕鐵道環島｜193 站 3D 紙雕立體書與 AI 協作開發紀實〉與〈預見 AI 分行：水墨行舟｜國泰世華初階主管 AI 工作坊講義（12/2）〉。檔案 2,630,298→2,643,679 bytes，43,080→43,345 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/6ab335a07e1e99f98e90ed989b1c87cf37d164f9"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-11-30",
+    "captured_at": "2026-12-01",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -783,10 +798,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "14cdb6ca7ebeda81c86da4fe967ab3addabb35e8",
-      "bytes": 2630298,
-      "lines": 43080,
-      "item_count": 461
+      "blob_sha": "6ed221444ed6fc71d40f1069bb35aebaa4d5001f",
+      "bytes": 2643679,
+      "lines": 43345,
+      "item_count": 463
     },
     "ga4": {
       "property_name": "537sonic.cc",
