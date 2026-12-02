@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-11-30",
-    "commit": "6ab335a07e1e99f98e90ed989b1c87cf37d164f9",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/6ab335a07e1e99f98e90ed989b1c87cf37d164f9",
-    "message": "Add Cathay 12/2 supervisor AI workshop handout page and indexes",
-    "summary_zh": "作品索引 461→463 項；新增〈臺灣紙雕鐵道環島〉與〈預見 AI 分行：水墨行舟｜國泰世華初階主管 AI 工作坊講義（12/2）〉，沒有移除或既有項目欄位改動。"
+    "date": "2026-12-02",
+    "commit": "16d95bc103a83fa33a3760fbeb90b277d3acdc78",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/16d95bc103a83fa33a3760fbeb90b277d3acdc78",
+    "message": "Publish CMS article: 讀完《電話新史》，我整理出六個檢驗面向，看今天的 AI 究竟走到哪裡",
+    "summary_zh": "文章索引 423→424 篇；新增〈讀完《電話新史》，我整理出六個檢驗面向，看今天的 AI 究竟走到哪裡〉，沒有移除或既有文章欄位改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -185,22 +185,22 @@
     },
     {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "7bfb1c25631588b2befb13fc023f47951758496c",
-      "bytes": 445202,
-      "lines": 9087
+      "blob_sha": "3b08c217cacb6dc70d1e80f05820c6c443d9a9aa",
+      "bytes": 446493,
+      "lines": 9122
     },
     {
       "path": "works/taxonomy.json",
-      "blob_sha": "8e7025705a8d8011190edf738efbb3389586b5fd",
-      "bytes": 58867,
+      "blob_sha": "b186473ce54d5e79e6de1fef45855bf10ac07579",
+      "bytes": 58855,
       "lines": 3206
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "6ed221444ed6fc71d40f1069bb35aebaa4d5001f",
-      "bytes": 2643679,
-      "lines": 43345,
-      "item_count": 463
+      "blob_sha": "c08ca68b35eaa59c9c17eff902a18fcae56cc910",
+      "bytes": 2652728,
+      "lines": 43559,
+      "item_count": 465
     }
   ],
   "history": [
@@ -768,10 +768,47 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/6ab335a07e1e99f98e90ed989b1c87cf37d164f9"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-01T21:08:11+08:00",
+      "title": "電話紙雕展間與三版地圖比較入列，四個分類詞轉正",
+      "summary": "作品索引由 463 項增至 465 項，新增 2、移除 0，並有 1 個既有項目更新欄位。新增〈電話新史：紙雕第一人稱互動展間（密碼鎖定）〉，收錄二十章 3D 紙雕展間、48 件剪紙雕件、39 張摺紙立方體、章節配樂與繁中對照閱覽器；另新增〈同一份規格，三個 AI 工具做出的分行情資地圖｜ChatGPT、AntiGravity、Claude 工作流程比較〉。〈水墨行舟〉更新 searchKeywords、searchText、updatedAt，補入 tree.js、花樹、柳樹、江岸動物、白鵝、水牛、白鷺與生態多樣性等關鍵字。作品索引由 2,643,679 增至 2,652,728 bytes，行數由 43,345 增至 43,559。分類詞彙表則將「地圖投影」「PMF-Game-Levels」「走路閒聊談個案」「跑不停系列」由 candidate 改為 active；主題仍為 453 個、系列仍為 139 個。哎呦喂，這天既收新作品，也替四個舊詞彙辦了轉正，索引看似只是多兩筆，背後倒順手整理了一輪名冊。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/d05a148f92da48b8ba517898e0f28db4a4d937ac",
+      "changes": [
+        {
+          "path": "works/taxonomy.json",
+          "old_sha": "8e7025705a8d8011190edf738efbb3389586b5fd",
+          "new_sha": "b186473ce54d5e79e6de1fef45855bf10ac07579",
+          "summary": "「地圖投影」「PMF-Game-Levels」「走路閒聊談個案」「跑不停系列」的 status 由 candidate 改為 active；主題維持 453 個、系列維持 139 個。檔案 58,867→58,855 bytes，行數維持 3,206。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/d98246e8b4ef88f00676ddf9c64e9f1454f3d64e"
+        },
+        {
+          "path": "works/works-index.json",
+          "old_sha": "6ed221444ed6fc71d40f1069bb35aebaa4d5001f",
+          "new_sha": "c08ca68b35eaa59c9c17eff902a18fcae56cc910",
+          "summary": "完整索引比對：463→465 項，新增 2、移除 0、既有項目改動 1。新增〈電話新史：紙雕第一人稱互動展間（密碼鎖定）〉與〈同一份規格，三個 AI 工具做出的分行情資地圖｜ChatGPT、AntiGravity、Claude 工作流程比較〉；〈水墨行舟〉更新 searchKeywords、searchText、updatedAt，補入 tree.js、花樹、柳樹、江岸動物、白鵝、水牛、白鷺與生態多樣性等關鍵字。檔案 2,643,679→2,652,728 bytes，43,345→43,559 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/d05a148f92da48b8ba517898e0f28db4a4d937ac"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-02T07:44:12+08:00",
+      "title": "《電話新史》六個檢驗面向進入文章索引",
+      "summary": "文章索引由 423 篇增至 424 篇，新增 1、移除 0，既有文章未見欄位改動。新增〈讀完《電話新史》，我整理出六個檢驗面向，看今天的 AI 究竟走到哪裡〉，以 1975 年曼哈頓電話交換中心失火為起點，對照 2024 至 2026 年產業資料，整理斷裂逆向測試、巨頭雙軌決策、日常情感陪伴、代理治理、語言相變與台灣實體供應鏈六個面向。索引由 445,202 增至 446,493 bytes，行數由 9,087 增至 9,122。清晨七點多，文章索引先從電話斷訊談到生成式 AI，這個早晨的跨度著實不小。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/16d95bc103a83fa33a3760fbeb90b277d3acdc78",
+      "changes": [
+        {
+          "path": "share/blog/blog-index.json",
+          "old_sha": "7bfb1c25631588b2befb13fc023f47951758496c",
+          "new_sha": "3b08c217cacb6dc70d1e80f05820c6c443d9a9aa",
+          "summary": "完整索引比對：423→424 篇，新增 1、移除 0、既有文章改動 0。新增〈讀完《電話新史》，我整理出六個檢驗面向，看今天的 AI 究竟走到哪裡〉。檔案 445,202→446,493 bytes，9,087→9,122 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/16d95bc103a83fa33a3760fbeb90b277d3acdc78"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-01",
+    "captured_at": "2026-12-02",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -782,15 +819,15 @@
     },
     "blog_index": {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "7bfb1c25631588b2befb13fc023f47951758496c",
-      "bytes": 445202,
-      "lines": 9087,
-      "entries": 423
+      "blob_sha": "3b08c217cacb6dc70d1e80f05820c6c443d9a9aa",
+      "bytes": 446493,
+      "lines": 9122,
+      "entries": 424
     },
     "works_taxonomy": {
       "path": "works/taxonomy.json",
-      "blob_sha": "8e7025705a8d8011190edf738efbb3389586b5fd",
-      "bytes": 58867,
+      "blob_sha": "b186473ce54d5e79e6de1fef45855bf10ac07579",
+      "bytes": 58855,
       "lines": 3206,
       "top_level_categories": 11,
       "topics": 453,
@@ -798,10 +835,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "6ed221444ed6fc71d40f1069bb35aebaa4d5001f",
-      "bytes": 2643679,
-      "lines": 43345,
-      "item_count": 463
+      "blob_sha": "c08ca68b35eaa59c9c17eff902a18fcae56cc910",
+      "bytes": 2652728,
+      "lines": 43559,
+      "item_count": 465
     },
     "ga4": {
       "property_name": "537sonic.cc",
