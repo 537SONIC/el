@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-02",
-    "commit": "16d95bc103a83fa33a3760fbeb90b277d3acdc78",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/16d95bc103a83fa33a3760fbeb90b277d3acdc78",
-    "message": "Publish CMS article: 讀完《電話新史》，我整理出六個檢驗面向，看今天的 AI 究竟走到哪裡",
-    "summary_zh": "文章索引 423→424 篇；新增〈讀完《電話新史》，我整理出六個檢驗面向，看今天的 AI 究竟走到哪裡〉，沒有移除或既有文章欄位改動。"
+    "date": "2026-12-04",
+    "commit": "6e4c5fecc9b41391493d85e5cbc71d15162bce73",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/6e4c5fecc9b41391493d85e5cbc71d15162bce73",
+    "message": "水墨行舟：奇觀版取代正式版（23 種奇觀、外掛包、中英開發紀錄第十二輪、Works 更新）",
+    "summary_zh": "作品索引維持 468 項；〈水墨行舟〉更新摘要、搜尋關鍵字、搜尋文字與更新時間，補入 23 種江上奇觀及相關搜尋詞。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "c08ca68b35eaa59c9c17eff902a18fcae56cc910",
-      "bytes": 2652728,
-      "lines": 43559,
-      "item_count": 465
+      "blob_sha": "a42586d859207b80ea78c54c7e925118c1c1fa00",
+      "bytes": 2665739,
+      "lines": 43854,
+      "item_count": 468
     }
   ],
   "history": [
@@ -805,10 +805,40 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/16d95bc103a83fa33a3760fbeb90b277d3acdc78"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-03T16:46:10+08:00",
+      "title": "電話紙雕紀錄片、跳白線的羊與丹頂鶴同日入列",
+      "summary": "作品索引由 465 項增至 468 項，新增 3、移除 0，既有項目未見欄位改動。新增〈從《電話新史》看今天的 AI｜互動紙雕紀錄片（八個單元，約 37 分鐘）〉，以紙雕動畫、AI 複製聲線旁白、字幕與逐字稿呈現六個 AI 檢驗面向；新增〈羊為什麼跳白線｜She Jump, I Jump 生態小筆記與四關遊戲〉，整理羊嗅聞、退後與越線行為，並附四關直式遊戲；另新增〈丹頂鶴飛行誌｜國泰世華「預見 AI 分行」全日課堂互動回顧（三段航程、十六站）〉，可切換像素版與高畫質版。索引由 2,652,728 增至 2,665,197 bytes，行數由 43,559 增至 43,847。看起來這天的索引很會轉場：先講電話，再看羊跳線，最後跟著丹頂鶴飛完整天課程。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/4e26963380b07643c254c1181f67a3770f51f71b",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "c08ca68b35eaa59c9c17eff902a18fcae56cc910",
+          "new_sha": "2d44891910f5a18ea6eefebad87bd836b24b8aa5",
+          "summary": "完整索引比對：465→468 項，新增 3、移除 0、既有項目改動 0。新增〈從《電話新史》看今天的 AI｜互動紙雕紀錄片（八個單元，約 37 分鐘）〉、〈羊為什麼跳白線｜She Jump, I Jump 生態小筆記與四關遊戲〉與〈丹頂鶴飛行誌｜國泰世華「預見 AI 分行」全日課堂互動回顧（三段航程、十六站）〉。檔案 2,652,728→2,665,197 bytes，43,559→43,847 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/4e26963380b07643c254c1181f67a3770f51f71b"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-04T09:05:25+08:00",
+      "title": "水墨行舟多了二十三種江上奇觀",
+      "summary": "作品索引維持 468 項，新增 0、移除 0；〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉更新 summary、searchKeywords、searchText、updatedAt。摘要新增每隔一兩分鐘出現一場帶顏色的江上奇觀，共 23 種，包括巨馬渡江、北冥有鯤與大鵬扶搖；搜尋欄位補入奇觀、山海經、巨獸、北冥有鯤、大鵬、鼉龍與 WildMesh。索引由 2,665,197 增至 2,665,739 bytes，行數由 43,847 增至 43,854。嘖嘖，作品數沒動，江面倒熱鬧了不少。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/6e4c5fecc9b41391493d85e5cbc71d15162bce73",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "2d44891910f5a18ea6eefebad87bd836b24b8aa5",
+          "new_sha": "a42586d859207b80ea78c54c7e925118c1c1fa00",
+          "summary": "完整索引比對：468 項維持不變，新增 0、移除 0、既有項目改動 1。〈水墨行舟〉更新 summary、searchKeywords、searchText、updatedAt，新增 23 種江上奇觀說明及奇觀、山海經、巨獸、北冥有鯤、大鵬、鼉龍、WildMesh 等搜尋詞。檔案 2,665,197→2,665,739 bytes，43,847→43,854 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/6e4c5fecc9b41391493d85e5cbc71d15162bce73"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-02",
+    "captured_at": "2026-12-04",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -835,10 +865,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "c08ca68b35eaa59c9c17eff902a18fcae56cc910",
-      "bytes": 2652728,
-      "lines": 43559,
-      "item_count": 465
+      "blob_sha": "a42586d859207b80ea78c54c7e925118c1c1fa00",
+      "bytes": 2665739,
+      "lines": 43854,
+      "item_count": 468
     },
     "ga4": {
       "property_name": "537sonic.cc",
