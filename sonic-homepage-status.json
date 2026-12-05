@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-04",
-    "commit": "6e4c5fecc9b41391493d85e5cbc71d15162bce73",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/6e4c5fecc9b41391493d85e5cbc71d15162bce73",
-    "message": "水墨行舟：奇觀版取代正式版（23 種奇觀、外掛包、中英開發紀錄第十二輪、Works 更新）",
-    "summary_zh": "作品索引維持 468 項；〈水墨行舟〉更新摘要、搜尋關鍵字、搜尋文字與更新時間，補入 23 種江上奇觀及相關搜尋詞。"
+    "date": "2026-12-05",
+    "commit": "4d9513e8eeb7133be1df30751266fe6261a83505",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/4d9513e8eeb7133be1df30751266fe6261a83505",
+    "message": "修正 12/5 頁面 og 網址與 AIEA 場地文字 (#44)",
+    "summary_zh": "作品索引 469→472 項；新增兩份逢甲大學 AIEA 判斷力課堂像素大地圖互動講義，以及〈鳥事很聰明〉十關手機小遊戲，沒有移除或既有項目欄位改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "a42586d859207b80ea78c54c7e925118c1c1fa00",
-      "bytes": 2665739,
-      "lines": 43854,
-      "item_count": 468
+      "blob_sha": "b546183aae59929e36e61281cb5f22cc54af705b",
+      "bytes": 2683829,
+      "lines": 44262,
+      "item_count": 472
     }
   ],
   "history": [
@@ -822,23 +822,38 @@
       ]
     },
     {
-      "checked_at": "2026-12-04T09:05:25+08:00",
-      "title": "水墨行舟多了二十三種江上奇觀",
-      "summary": "作品索引維持 468 項，新增 0、移除 0；〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉更新 summary、searchKeywords、searchText、updatedAt。摘要新增每隔一兩分鐘出現一場帶顏色的江上奇觀，共 23 種，包括巨馬渡江、北冥有鯤與大鵬扶搖；搜尋欄位補入奇觀、山海經、巨獸、北冥有鯤、大鵬、鼉龍與 WildMesh。索引由 2,665,197 增至 2,665,739 bytes，行數由 43,847 增至 43,854。嘖嘖，作品數沒動，江面倒熱鬧了不少。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/6e4c5fecc9b41391493d85e5cbc71d15162bce73",
+      "checked_at": "2026-12-04T23:16:37+08:00",
+      "title": "水墨行舟添奇觀，課堂投票工具也在晚間入列",
+      "summary": "作品索引由 468 項增至 469 項，新增 1、移除 0，並有 1 個既有項目更新欄位。〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉更新 summary、searchKeywords、searchText、updatedAt，新增巨馬渡江、北冥有鯤與大鵬扶搖等 23 種江上奇觀，以及奇觀、山海經、巨獸、鼉龍與 WildMesh 等搜尋詞。另新增〈老師，自己做課堂互動工具｜掃碼投票與抽人上台（直式短片 2 集＋上手指南）〉，收錄掃碼投票、依立場抽人、課前後對照、七個實作步驟與可複製提示詞。索引由 2,665,197 增至 2,670,651 bytes，行數由 43,847 增至 43,961。一天先讓江面多二十三種奇觀，晚上再把掃碼投票搬進索引，行程還真排得挺滿。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/c708660a9d3741e2a226b0eb9c8f87c818f86614",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "2d44891910f5a18ea6eefebad87bd836b24b8aa5",
-          "new_sha": "a42586d859207b80ea78c54c7e925118c1c1fa00",
-          "summary": "完整索引比對：468 項維持不變，新增 0、移除 0、既有項目改動 1。〈水墨行舟〉更新 summary、searchKeywords、searchText、updatedAt，新增 23 種江上奇觀說明及奇觀、山海經、巨獸、北冥有鯤、大鵬、鼉龍、WildMesh 等搜尋詞。檔案 2,665,197→2,665,739 bytes，43,847→43,854 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/6e4c5fecc9b41391493d85e5cbc71d15162bce73"
+          "new_sha": "d1b5d69d99df5c879287b696d99b02eeb2028876",
+          "summary": "完整索引比對：468→469 項，新增 1、移除 0、既有項目改動 1。〈水墨行舟〉更新 summary、searchKeywords、searchText、updatedAt，補入 23 種江上奇觀與相關搜尋詞；新增〈老師，自己做課堂互動工具｜掃碼投票與抽人上台（直式短片 2 集＋上手指南）〉。檔案 2,665,197→2,670,651 bytes，43,847→43,961 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/c708660a9d3741e2a226b0eb9c8f87c818f86614"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-05T07:09:50+08:00",
+      "title": "兩座判斷力課堂像素地圖和十關鳥事同日入列",
+      "summary": "作品索引由 469 項增至 472 項，新增 3、移除 0，既有項目未見欄位改動。新增〈判斷力課堂：像素大地圖互動講義｜逢甲大學 AIEA 12/5 課堂設計實作〉，以六座地標串起 Kvadrat 討論、課堂設計精靈、ChatGPT Project、Google Drive 與 Gemini Notebook；新增〈判斷力課堂設計｜逢甲大學 AIEA 12/5 像素大地圖：把判斷力放進你自己的課〉，可在七站像素小鎮闖關、切換時段與純講義模式；另新增〈鳥事很聰明｜十種鳥的真實研究與十關手機小遊戲〉，以十項已發表研究配成十關遊戲並標示證據等級。索引由 2,670,651 增至 2,683,829 bytes，行數由 43,961 增至 44,262。看起來今天一邊走進像素小鎮，一邊看烏鴉借車開核桃，索引對題材向來來者不拒。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/4d9513e8eeb7133be1df30751266fe6261a83505",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "d1b5d69d99df5c879287b696d99b02eeb2028876",
+          "new_sha": "b546183aae59929e36e61281cb5f22cc54af705b",
+          "summary": "完整索引比對：469→472 項，新增 3、移除 0、既有項目改動 0。新增兩份逢甲大學 AIEA 12/5 判斷力課堂像素大地圖互動講義，以及〈鳥事很聰明｜十種鳥的真實研究與十關手機小遊戲〉。檔案 2,670,651→2,683,829 bytes，43,961→44,262 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/4d9513e8eeb7133be1df30751266fe6261a83505"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-04",
+    "captured_at": "2026-12-05",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -865,10 +880,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "a42586d859207b80ea78c54c7e925118c1c1fa00",
-      "bytes": 2665739,
-      "lines": 43854,
-      "item_count": 468
+      "blob_sha": "b546183aae59929e36e61281cb5f22cc54af705b",
+      "bytes": 2683829,
+      "lines": 44262,
+      "item_count": 472
     },
     "ga4": {
       "property_name": "537sonic.cc",
