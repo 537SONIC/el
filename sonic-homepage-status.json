@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-05",
-    "commit": "4d9513e8eeb7133be1df30751266fe6261a83505",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/4d9513e8eeb7133be1df30751266fe6261a83505",
-    "message": "修正 12/5 頁面 og 網址與 AIEA 場地文字 (#44)",
-    "summary_zh": "作品索引 469→472 項；新增兩份逢甲大學 AIEA 判斷力課堂像素大地圖互動講義，以及〈鳥事很聰明〉十關手機小遊戲，沒有移除或既有項目欄位改動。"
+    "date": "2026-12-06",
+    "commit": "4d7d3800d5a3ab321d4b1d5e6058b6925a23f8f2",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/4d7d3800d5a3ab321d4b1d5e6058b6925a23f8f2",
+    "message": "新增逢甲 12/5 臺灣藍鵲課後講義與 Works 索引 (#45)",
+    "summary_zh": "作品索引 472→473 項；新增〈學生怎麼選，老師怎麼問？｜逢甲大學 AIEA 12/5 臺灣藍鵲課後講義〉，沒有移除或既有項目欄位改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "b546183aae59929e36e61281cb5f22cc54af705b",
-      "bytes": 2683829,
-      "lines": 44262,
-      "item_count": 472
+      "blob_sha": "7cb76225ab0e42ca9094a054216921a90715e427",
+      "bytes": 2688024,
+      "lines": 44358,
+      "item_count": 473
     }
   ],
   "history": [
@@ -850,10 +850,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/4d9513e8eeb7133be1df30751266fe6261a83505"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-06T09:12:10+08:00",
+      "title": "臺灣藍鵲飛進課後講義，作品索引再添一項",
+      "summary": "作品索引由 472 項增至 473 項，新增 1、移除 0，既有項目未見欄位改動。新增〈學生怎麼選，老師怎麼問？｜逢甲大學 AIEA 12/5 臺灣藍鵲課後講義〉，以臺灣藍鵲串起六站課堂紀錄，內容包含多代理人驗收、白板連線查證、AI 介入等級、動畫講義換課、逐字稿換檔核對與 Gemini Notebook 助教試用，並附錄音時間連結與練習。索引由 2,683,829 增至 2,688,024 bytes，行數由 44,262 增至 44,358。今天輪到藍鵲帶路，昨天的課堂於是多了一條可以慢慢回看的路線。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/4d7d3800d5a3ab321d4b1d5e6058b6925a23f8f2",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "b546183aae59929e36e61281cb5f22cc54af705b",
+          "new_sha": "7cb76225ab0e42ca9094a054216921a90715e427",
+          "summary": "完整索引比對：472→473 項，新增 1、移除 0、既有項目改動 0。新增〈學生怎麼選，老師怎麼問？｜逢甲大學 AIEA 12/5 臺灣藍鵲課後講義〉。檔案 2,683,829→2,688,024 bytes，44,262→44,358 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/4d7d3800d5a3ab321d4b1d5e6058b6925a23f8f2"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-05",
+    "captured_at": "2026-12-06",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -880,10 +895,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "b546183aae59929e36e61281cb5f22cc54af705b",
-      "bytes": 2683829,
-      "lines": 44262,
-      "item_count": 472
+      "blob_sha": "7cb76225ab0e42ca9094a054216921a90715e427",
+      "bytes": 2688024,
+      "lines": 44358,
+      "item_count": 473
     },
     "ga4": {
       "property_name": "537sonic.cc",
