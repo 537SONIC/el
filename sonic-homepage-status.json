@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-06",
-    "commit": "4d7d3800d5a3ab321d4b1d5e6058b6925a23f8f2",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/4d7d3800d5a3ab321d4b1d5e6058b6925a23f8f2",
-    "message": "新增逢甲 12/5 臺灣藍鵲課後講義與 Works 索引 (#45)",
-    "summary_zh": "作品索引 472→473 項；新增〈學生怎麼選，老師怎麼問？｜逢甲大學 AIEA 12/5 臺灣藍鵲課後講義〉，沒有移除或既有項目欄位改動。"
+    "date": "2026-12-07",
+    "commit": "61ace94c47e09fc496e4edf6f65631c1d3c76c01",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/61ace94c47e09fc496e4edf6f65631c1d3c76c01",
+    "message": "Add 屋脊漫遊 AI tools comparison page (Antigravity / Codex / Claude) (#60)",
+    "summary_zh": "作品索引 473→474 項；新增〈同一個屋頂、相近的素材，兩個 AI 工具做出的《屋脊漫遊》｜Antigravity、Codex 與 Claude 接手編修比較〉，沒有移除或既有項目欄位改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "7cb76225ab0e42ca9094a054216921a90715e427",
-      "bytes": 2688024,
-      "lines": 44358,
-      "item_count": 473
+      "blob_sha": "a6e3fc0d31a3fa3bac0a28c19c31a2d0f12af77b",
+      "bytes": 2692952,
+      "lines": 44472,
+      "item_count": 474
     }
   ],
   "history": [
@@ -865,10 +865,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/4d7d3800d5a3ab321d4b1d5e6058b6925a23f8f2"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-07T08:48:36+08:00",
+      "title": "兩隻幼貓上了屋脊，三個 AI 版本也一起入列",
+      "summary": "作品索引由 473 項增至 474 項，新增 1、移除 0，既有項目未見欄位改動。新增〈同一個屋頂、相近的素材，兩個 AI 工具做出的《屋脊漫遊》｜Antigravity、Codex 與 Claude 接手編修比較〉，整理兩隻幼貓在老街屋脊漫遊的 2.5D 像素遊戲，比較 Google Antigravity、OpenAI Codex 與 Claude 接手編修後的製作路線、128 層像素雕塑、物理、聲音與驗證方式；三個版本皆可直接遊玩。索引由 2,688,024 增至 2,692,952 bytes，行數由 44,358 增至 44,472。說來也有趣，兩隻貓在屋頂散步，索引倒把三套 AI 工作方式都收進來了。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/61ace94c47e09fc496e4edf6f65631c1d3c76c01",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "7cb76225ab0e42ca9094a054216921a90715e427",
+          "new_sha": "a6e3fc0d31a3fa3bac0a28c19c31a2d0f12af77b",
+          "summary": "完整索引比對：473→474 項，新增 1、移除 0、既有項目改動 0。新增〈同一個屋頂、相近的素材，兩個 AI 工具做出的《屋脊漫遊》｜Antigravity、Codex 與 Claude 接手編修比較〉。檔案 2,688,024→2,692,952 bytes，44,358→44,472 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/61ace94c47e09fc496e4edf6f65631c1d3c76c01"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-06",
+    "captured_at": "2026-12-07",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -895,10 +910,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "7cb76225ab0e42ca9094a054216921a90715e427",
-      "bytes": 2688024,
-      "lines": 44358,
-      "item_count": 473
+      "blob_sha": "a6e3fc0d31a3fa3bac0a28c19c31a2d0f12af77b",
+      "bytes": 2692952,
+      "lines": 44472,
+      "item_count": 474
     },
     "ga4": {
       "property_name": "537sonic.cc",
