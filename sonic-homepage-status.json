@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-07",
-    "commit": "61ace94c47e09fc496e4edf6f65631c1d3c76c01",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/61ace94c47e09fc496e4edf6f65631c1d3c76c01",
-    "message": "Add 屋脊漫遊 AI tools comparison page (Antigravity / Codex / Claude) (#60)",
-    "summary_zh": "作品索引 473→474 項；新增〈同一個屋頂、相近的素材，兩個 AI 工具做出的《屋脊漫遊》｜Antigravity、Codex 與 Claude 接手編修比較〉，沒有移除或既有項目欄位改動。"
+    "date": "2026-12-08",
+    "commit": "b593e76ac3cb2ef9cda8c03e58e5851438996d5e",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/b593e76ac3cb2ef9cda8c03e58e5851438996d5e",
+    "message": "Add CM108G branch-story game design page for teachers (#64)",
+    "summary_zh": "作品索引 474→475 項；新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉，沒有移除或既有項目欄位改動。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "a6e3fc0d31a3fa3bac0a28c19c31a2d0f12af77b",
-      "bytes": 2692952,
-      "lines": 44472,
-      "item_count": 474
+      "blob_sha": "8b458b053bc288dcd76155596c36a2e5fd13b333",
+      "bytes": 2697949,
+      "lines": 44575,
+      "item_count": 475
     }
   ],
   "history": [
@@ -880,10 +880,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/61ace94c47e09fc496e4edf6f65631c1d3c76c01"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-08T09:46:08+08:00",
+      "title": "Judy 的承諾長成分支遊戲，教師設計講義也入列",
+      "summary": "作品索引由 474 項增至 475 項，新增 1、移除 0，既有項目未見欄位改動。新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉，以管理學第 14 週的「Judy 答應了一件事」為例，整理固定主線與暫停點、一個承諾牽動五人、對峙桌回合、機率修正及三種結局；另附 3 分半介紹影片、可複製提示詞與逐一檢查分支的做法。索引由 2,692,952 增至 2,697,949 bytes，行數由 44,472 增至 44,575。看起來大有進展喔，Judy 才答應一件事，索引便多出一整套讓老師拆解劇情的路線。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/b593e76ac3cb2ef9cda8c03e58e5851438996d5e",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "a6e3fc0d31a3fa3bac0a28c19c31a2d0f12af77b",
+          "new_sha": "8b458b053bc288dcd76155596c36a2e5fd13b333",
+          "summary": "完整索引比對：474→475 項，新增 1、移除 0、既有項目改動 0。新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉。檔案 2,692,952→2,697,949 bytes，44,472→44,575 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/b593e76ac3cb2ef9cda8c03e58e5851438996d5e"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-07",
+    "captured_at": "2026-12-08",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -910,10 +925,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "a6e3fc0d31a3fa3bac0a28c19c31a2d0f12af77b",
-      "bytes": 2692952,
-      "lines": 44472,
-      "item_count": 474
+      "blob_sha": "8b458b053bc288dcd76155596c36a2e5fd13b333",
+      "bytes": 2697949,
+      "lines": 44575,
+      "item_count": 475
     },
     "ga4": {
       "property_name": "537sonic.cc",
