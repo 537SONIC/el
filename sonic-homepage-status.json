@@ -6,10 +6,10 @@
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
     "date": "2026-12-08",
-    "commit": "b593e76ac3cb2ef9cda8c03e58e5851438996d5e",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/b593e76ac3cb2ef9cda8c03e58e5851438996d5e",
-    "message": "Add CM108G branch-story game design page for teachers (#64)",
-    "summary_zh": "作品索引 474→475 項；新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉，沒有移除或既有項目欄位改動。"
+    "commit": "4786d07451236a8ac515125b59bbddd1632bfd03",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/4786d07451236a8ac515125b59bbddd1632bfd03",
+    "message": "CM108G branch-story design page: theory basis and five full one-shot prompts (#65)",
+    "summary_zh": "作品索引 474→475 項；新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉。當日後續版本補入五層分支設計、八組理論依據與五段完整 One-shot 提示詞；沒有移除其他項目。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,9 +197,9 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "8b458b053bc288dcd76155596c36a2e5fd13b333",
-      "bytes": 2697949,
-      "lines": 44575,
+      "blob_sha": "ea6b85ca74a4c4da6979814807412cb8c48eb5e5",
+      "bytes": 2698837,
+      "lines": 44580,
       "item_count": 475
     }
   ],
@@ -882,23 +882,23 @@
       ]
     },
     {
-      "checked_at": "2026-12-08T09:46:08+08:00",
-      "title": "Judy 的承諾長成分支遊戲，教師設計講義也入列",
-      "summary": "作品索引由 474 項增至 475 項，新增 1、移除 0，既有項目未見欄位改動。新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉，以管理學第 14 週的「Judy 答應了一件事」為例，整理固定主線與暫停點、一個承諾牽動五人、對峙桌回合、機率修正及三種結局；另附 3 分半介紹影片、可複製提示詞與逐一檢查分支的做法。索引由 2,692,952 增至 2,697,949 bytes，行數由 44,472 增至 44,575。看起來大有進展喔，Judy 才答應一件事，索引便多出一整套讓老師拆解劇情的路線。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/b593e76ac3cb2ef9cda8c03e58e5851438996d5e",
+      "checked_at": "2026-12-08T10:09:03+08:00",
+      "title": "Judy 的承諾長成分支遊戲，理論與五段提示詞也補齊",
+      "summary": "作品索引由 474 項增至 475 項，新增 1、移除 0，日初既有項目未見欄位改動。新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉，以管理學第 14 週的「Judy 答應了一件事」為例，整理五層分支設計、八組理論依據、3 分半介紹影片，以及設計藍圖、劇情、分支與機率、畫面角色與玩法、逐條檢查五段完整 One-shot 提示詞。索引由 2,692,952 增至 2,698,837 bytes，行數由 44,472 增至 44,580。嘖嘖，一個承諾先長出遊戲，過沒多久又補上理論和五段提示詞，這份講義很懂得把自己交代完整。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/4786d07451236a8ac515125b59bbddd1632bfd03",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "a6e3fc0d31a3fa3bac0a28c19c31a2d0f12af77b",
-          "new_sha": "8b458b053bc288dcd76155596c36a2e5fd13b333",
-          "summary": "完整索引比對：474→475 項，新增 1、移除 0、既有項目改動 0。新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉。檔案 2,692,952→2,697,949 bytes，44,472→44,575 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/b593e76ac3cb2ef9cda8c03e58e5851438996d5e"
+          "new_sha": "ea6b85ca74a4c4da6979814807412cb8c48eb5e5",
+          "summary": "完整索引日初／日終比對：474→475 項，新增 1、移除 0、日初既有項目改動 0。新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉；最終版本包含五層分支設計、八組理論依據與五段完整 One-shot 提示詞。檔案 2,692,952→2,698,837 bytes，44,472→44,580 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/4786d07451236a8ac515125b59bbddd1632bfd03"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-08",
+    "captured_at": "2026-12-09",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -925,9 +925,9 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "8b458b053bc288dcd76155596c36a2e5fd13b333",
-      "bytes": 2697949,
-      "lines": 44575,
+      "blob_sha": "ea6b85ca74a4c4da6979814807412cb8c48eb5e5",
+      "bytes": 2698837,
+      "lines": 44580,
       "item_count": 475
     },
     "ga4": {
