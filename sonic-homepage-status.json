@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-08",
-    "commit": "4786d07451236a8ac515125b59bbddd1632bfd03",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/4786d07451236a8ac515125b59bbddd1632bfd03",
-    "message": "CM108G branch-story design page: theory basis and five full one-shot prompts (#65)",
-    "summary_zh": "作品索引 474→475 項；新增〈分支劇情遊戲講義｜一邊玩，一邊學領導（教師設計方案＋介紹影片＋One-shot 提示詞）〉。當日後續版本補入五層分支設計、八組理論依據與五段完整 One-shot 提示詞；沒有移除其他項目。"
+    "date": "2026-12-10",
+    "commit": "0a73495e3aa1c1395053cfd167c1896bc1347479",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/0a73495e3aa1c1395053cfd167c1896bc1347479",
+    "message": "Separate the convex CRT television from the front-loading cassette deck",
+    "summary_zh": "作品索引維持 478 項；〈TAPE_DECK — 互動卡帶放映室〉更新摘要、搜尋詞與更新時間，說明改為獨立前置錄放影機搭配 4:3 曲面 CRT 電視，可選播 13 卷互動作品與 36 卷教學影片。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "ea6b85ca74a4c4da6979814807412cb8c48eb5e5",
-      "bytes": 2698837,
-      "lines": 44580,
-      "item_count": 475
+      "blob_sha": "6686b00d9360d95004a643a92c880a159791a577",
+      "bytes": 2710559,
+      "lines": 44863,
+      "item_count": 478
     }
   ],
   "history": [
@@ -895,10 +895,40 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/4786d07451236a8ac515125b59bbddd1632bfd03"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-09T22:42:14+08:00",
+      "title": "第三號鏡頭、政大互動簡報與卡帶放映室同日入列",
+      "summary": "作品索引由 475 項增至 478 項，新增 3、移除 0，日初既有項目未見欄位改動。新增〈第三號鏡頭（SnowCrossing）｜3D 監視器互動劇場（A 方案流暢圓潤與外掛版）〉、〈水墨行舟｜先判斷，AI 才進場：政大商學院分享互動簡報（22 頁）〉與〈TAPE_DECK — 互動卡帶放映室〉；第三號鏡頭收錄札幌雪夜路口 365 日觀察與倒帶互動，政大簡報以 22 頁整理課堂五階段、AI 追問與課後紀錄，卡帶放映室在當日日終收錄 9 件可操作作品。索引由 2,698,837 增至 2,709,929 bytes，行數由 44,580 增至 44,846。哎呦喂，一天裡監視器、互動簡報和卡帶電視先後來報到，作品索引倒是照單全收，安靜地多了三筆。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/60c89951ebe60953bf0f0d1386185c5c432caeb1",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "ea6b85ca74a4c4da6979814807412cb8c48eb5e5",
+          "new_sha": "fd4f933c4741260f55c55a6d37da410e208a4ae6",
+          "summary": "完整索引日初／日終比對：475→478 項，新增 3、移除 0、日初既有項目改動 0。新增〈第三號鏡頭（SnowCrossing）｜3D 監視器互動劇場（A 方案流暢圓潤與外掛版）〉、〈水墨行舟｜先判斷，AI 才進場：政大商學院分享互動簡報（22 頁）〉與〈TAPE_DECK — 互動卡帶放映室〉。檔案 2,698,837→2,709,929 bytes，44,580→44,846 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/60c89951ebe60953bf0f0d1386185c5c432caeb1"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-10T09:11:42+08:00",
+      "title": "TAPE_DECK 拆開曲面電視與錄放影機，選播內容也擴充",
+      "summary": "作品索引維持 478 項，新增 0、移除 0；〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt。說明由 9 件互動作品改為獨立前置錄放影機搭配 4:3 曲面 CRT 電視，可選播 13 卷互動作品與 36 卷教學影片，並補入直式內容置中、系列接續播放、片尾自動退帶，以及 CRT、映像管電視、錄放影機、滑板跑酷、Rooftop Ramble、Taiwan Rider 等搜尋詞。索引由 2,709,929 增至 2,710,559 bytes，行數由 44,846 增至 44,863。看來卡帶數量一多，電視和錄放影機也得各自站好位置，老設備的分工反而交代得很清楚。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/0a73495e3aa1c1395053cfd167c1896bc1347479",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "fd4f933c4741260f55c55a6d37da410e208a4ae6",
+          "new_sha": "6686b00d9360d95004a643a92c880a159791a577",
+          "summary": "完整索引日初／目前版本比對：478→478 項，新增 0、移除 0、既有項目改動 1。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt；內容改為前置錄放影機搭配 4:3 曲面 CRT 電視，選播 13 卷互動作品與 36 卷教學影片。檔案 2,709,929→2,710,559 bytes，44,846→44,863 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/0a73495e3aa1c1395053cfd167c1896bc1347479"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-09",
+    "captured_at": "2026-12-10",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -925,10 +955,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "ea6b85ca74a4c4da6979814807412cb8c48eb5e5",
-      "bytes": 2698837,
-      "lines": 44580,
-      "item_count": 475
+      "blob_sha": "6686b00d9360d95004a643a92c880a159791a577",
+      "bytes": 2710559,
+      "lines": 44863,
+      "item_count": 478
     },
     "ga4": {
       "property_name": "537sonic.cc",
