@@ -6,10 +6,10 @@
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
     "date": "2026-12-10",
-    "commit": "0a73495e3aa1c1395053cfd167c1896bc1347479",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/0a73495e3aa1c1395053cfd167c1896bc1347479",
-    "message": "Separate the convex CRT television from the front-loading cassette deck",
-    "summary_zh": "作品索引維持 478 項；〈TAPE_DECK — 互動卡帶放映室〉更新摘要、搜尋詞與更新時間，說明改為獨立前置錄放影機搭配 4:3 曲面 CRT 電視，可選播 13 卷互動作品與 36 卷教學影片。"
+    "commit": "d8edac4952d691c183ce80253145dccb54dcf50a",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/d8edac4952d691c183ce80253145dccb54dcf50a",
+    "message": "feat(grid-united): 升級雙機即時同步與教師導播密碼加密保護（V5.1）",
+    "summary_zh": "作品索引 478→479 項；新增 Grid United 互動學習頁，最終版本包含 14 步鏈式展開、22 節點因果樹、教師導播、投影模式、跨裝置即時同步與 ClassVote v2.0；同日〈TAPE_DECK〉亦更新摘要與搜尋欄位。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "6686b00d9360d95004a643a92c880a159791a577",
-      "bytes": 2710559,
-      "lines": 44863,
-      "item_count": 478
+      "blob_sha": "b6e1affa3819313f65392fd19982482a0e8de6a1",
+      "bytes": 2717418,
+      "lines": 45008,
+      "item_count": 479
     }
   ],
   "history": [
@@ -912,23 +912,23 @@
       ]
     },
     {
-      "checked_at": "2026-12-10T09:11:42+08:00",
-      "title": "TAPE_DECK 拆開曲面電視與錄放影機，選播內容也擴充",
-      "summary": "作品索引維持 478 項，新增 0、移除 0；〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt。說明由 9 件互動作品改為獨立前置錄放影機搭配 4:3 曲面 CRT 電視，可選播 13 卷互動作品與 36 卷教學影片，並補入直式內容置中、系列接續播放、片尾自動退帶，以及 CRT、映像管電視、錄放影機、滑板跑酷、Rooftop Ramble、Taiwan Rider 等搜尋詞。索引由 2,709,929 增至 2,710,559 bytes，行數由 44,846 增至 44,863。看來卡帶數量一多，電視和錄放影機也得各自站好位置，老設備的分工反而交代得很清楚。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/0a73495e3aa1c1395053cfd167c1896bc1347479",
+      "checked_at": "2026-12-10T10:46:06+08:00",
+      "title": "TAPE_DECK 整理設備分工，Grid United 也接上教師導播",
+      "summary": "作品索引由 478 項增至 479 項，新增 1、移除 0，並有 1 個日初既有項目更新欄位。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt，改為獨立前置錄放影機搭配 4:3 曲面 CRT 電視，可選播 13 卷互動作品與 36 卷教學影片。新增〈打造未來電網：Grid United（聯合電網）競標決策與機制展開｜互動學習頁（附教師導播模式）〉，最終版本包含 14 步鏈式展開、22 節點因果樹、16 份附錄重製圖表、62 條專有名詞、43 年 ARR 成本上限試算、密碼驗證教師導播、投影模式、跨裝置即時同步及 ClassVote v2.0。索引由 2,709,929 增至 2,717,418 bytes，行數由 44,846 增至 45,008。說來也有趣，早上先替老式電視分清設備，接著又把跨區電網接上即時同步，這天的線路可真不少。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/d8edac4952d691c183ce80253145dccb54dcf50a",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "fd4f933c4741260f55c55a6d37da410e208a4ae6",
-          "new_sha": "6686b00d9360d95004a643a92c880a159791a577",
-          "summary": "完整索引日初／目前版本比對：478→478 項，新增 0、移除 0、既有項目改動 1。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt；內容改為前置錄放影機搭配 4:3 曲面 CRT 電視，選播 13 卷互動作品與 36 卷教學影片。檔案 2,709,929→2,710,559 bytes，44,846→44,863 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/0a73495e3aa1c1395053cfd167c1896bc1347479"
+          "new_sha": "b6e1affa3819313f65392fd19982482a0e8de6a1",
+          "summary": "完整索引日初／日終比對：478→479 項，新增 1、移除 0、日初既有項目改動 1。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt；新增〈打造未來電網：Grid United（聯合電網）競標決策與機制展開｜互動學習頁（附教師導播模式）〉，最終版本包含教師導播、投影模式、跨裝置即時同步與 ClassVote v2.0。檔案 2,709,929→2,717,418 bytes，44,846→45,008 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/d8edac4952d691c183ce80253145dccb54dcf50a"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-10",
+    "captured_at": "2026-12-11",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -955,10 +955,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "6686b00d9360d95004a643a92c880a159791a577",
-      "bytes": 2710559,
-      "lines": 44863,
-      "item_count": 478
+      "blob_sha": "b6e1affa3819313f65392fd19982482a0e8de6a1",
+      "bytes": 2717418,
+      "lines": 45008,
+      "item_count": 479
     },
     "ga4": {
       "property_name": "537sonic.cc",
