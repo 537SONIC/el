@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-10",
-    "commit": "d8edac4952d691c183ce80253145dccb54dcf50a",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/d8edac4952d691c183ce80253145dccb54dcf50a",
-    "message": "feat(grid-united): 升級雙機即時同步與教師導播密碼加密保護（V5.1）",
-    "summary_zh": "作品索引 478→479 項；新增 Grid United 互動學習頁，最終版本包含 14 步鏈式展開、22 節點因果樹、教師導播、投影模式、跨裝置即時同步與 ClassVote v2.0；同日〈TAPE_DECK〉亦更新摘要與搜尋欄位。"
+    "date": "2026-12-12",
+    "commit": "3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980",
+    "message": "Deepen the widescreen CRT, wire the TV controls and auto-start seated tapes after five seconds",
+    "summary_zh": "作品索引維持 480 項；〈TAPE_DECK — 互動卡帶放映室〉更新摘要、搜尋詞與時間，補入厚殼 16:9 曲面 CRT、五秒自動播放、電視面板、選台與校色彩條。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "b6e1affa3819313f65392fd19982482a0e8de6a1",
-      "bytes": 2717418,
-      "lines": 45008,
-      "item_count": 479
+      "blob_sha": "dc4483b0349e79ec1c8df2f885078aeab5b5cc94",
+      "bytes": 2723818,
+      "lines": 45135,
+      "item_count": 480
     }
   ],
   "history": [
@@ -925,10 +925,40 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/d8edac4952d691c183ce80253145dccb54dcf50a"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-11T23:34:51+08:00",
+      "title": "Grid United 教學影片入列，TAPE_DECK 也添了卡帶櫃與環看",
+      "summary": "作品索引由 479 項增至 480 項，新增 1、移除 0，並有 1 個既有項目更新欄位。新增〈用三樣教具帶一個複雜個案｜Grid United 個案教學影片（20 分 19 秒，可下載原檔）〉，以真實課堂畫面分七段示範課堂問答、互動展開頁與講義三種教具，並附 ClassVote 開源專案、原檔下載及中文字幕。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt，改為 16:9 曲面 CRT，收錄 13 卷互動作品與 42 卷教學影片，可拖曳環看、從卡帶櫃與標籤黃頁選片，並支援快轉、快退及連播。索引由 2,717,418 增至 2,723,595 bytes，行數由 45,008 增至 45,131。看起來一支教學影片剛上架，卡帶櫃就順勢擴建，老電視的收藏癖倒是很跟得上進度。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/c38672444f0bb557b504092b47e841a146875a22",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "b6e1affa3819313f65392fd19982482a0e8de6a1",
+          "new_sha": "94204c3078d1bba4c88e4061a2b4312211912e41",
+          "summary": "完整索引日初／日終比對：479→480 項，新增 1、移除 0、日初既有項目改動 1。新增〈用三樣教具帶一個複雜個案｜Grid United 個案教學影片（20 分 19 秒，可下載原檔）〉；〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt，改為 16:9 曲面 CRT、13 卷互動作品與 42 卷教學影片，並加入卡帶櫃、選片、環看、快轉、快退及連播。檔案 2,717,418→2,723,595 bytes，45,008→45,131 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/c38672444f0bb557b504092b47e841a146875a22"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-12T07:25:52+08:00",
+      "title": "TAPE_DECK 加厚機殼，卡帶坐好五秒就自己開播",
+      "summary": "作品索引維持 480 項，新增 0、移除 0；〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt。說明改為厚殼 16:9 曲面 CRT 與獨立錄放影機，卡帶就位五秒後自動播放；電視面板可選台、切換校色彩條，並保留機殼環看、卡帶櫃、標籤黃頁、13 卷互動作品、42 卷教學影片、快轉、快退及連播。索引由 2,723,595 增至 2,723,818 bytes，行數由 45,131 增至 45,135。嘖嘖，連卡帶坐進去後要等幾秒都寫清楚了，這臺虛擬老電視比不少真機還講究操作禮數。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "94204c3078d1bba4c88e4061a2b4312211912e41",
+          "new_sha": "dc4483b0349e79ec1c8df2f885078aeab5b5cc94",
+          "summary": "完整索引日初／目前版本比對：480→480 項，新增 0、移除 0、既有項目改動 1。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt，補入厚殼 16:9 曲面 CRT、五秒自動播放、電視面板、選台與校色彩條。檔案 2,723,595→2,723,818 bytes，45,131→45,135 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-11",
+    "captured_at": "2026-12-12",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -955,10 +985,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "b6e1affa3819313f65392fd19982482a0e8de6a1",
-      "bytes": 2717418,
-      "lines": 45008,
-      "item_count": 479
+      "blob_sha": "dc4483b0349e79ec1c8df2f885078aeab5b5cc94",
+      "bytes": 2723818,
+      "lines": 45135,
+      "item_count": 480
     },
     "ga4": {
       "property_name": "537sonic.cc",
