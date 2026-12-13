@@ -6,10 +6,10 @@
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
     "date": "2026-12-12",
-    "commit": "3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980",
-    "message": "Deepen the widescreen CRT, wire the TV controls and auto-start seated tapes after five seconds",
-    "summary_zh": "作品索引維持 480 項；〈TAPE_DECK — 互動卡帶放映室〉更新摘要、搜尋詞與時間，補入厚殼 16:9 曲面 CRT、五秒自動播放、電視面板、選台與校色彩條。"
+    "commit": "628d1a7872b75c5bfa250516f43fa8dfc97463b3",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/628d1a7872b75c5bfa250516f43fa8dfc97463b3",
+    "message": "Share the current CRT cassette or lesson segment with one-click playback links",
+    "summary_zh": "作品索引 480→481 項；新增穆欣牙醫個案討論回顧影片，〈街頭疾走〉改為經典版與《湖畔小行星》雙遊戲入口，〈TAPE_DECK〉擴為 14 卷互動作品、43 卷教學影片並加入單集分享連結。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -197,10 +197,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "dc4483b0349e79ec1c8df2f885078aeab5b5cc94",
-      "bytes": 2723818,
-      "lines": 45135,
-      "item_count": 480
+      "blob_sha": "5711a7a0f66d5ca8c192bed0111d704771bbe252",
+      "bytes": 2729343,
+      "lines": 45262,
+      "item_count": 481
     }
   ],
   "history": [
@@ -942,23 +942,23 @@
       ]
     },
     {
-      "checked_at": "2026-12-12T07:25:52+08:00",
-      "title": "TAPE_DECK 加厚機殼，卡帶坐好五秒就自己開播",
-      "summary": "作品索引維持 480 項，新增 0、移除 0；〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt。說明改為厚殼 16:9 曲面 CRT 與獨立錄放影機，卡帶就位五秒後自動播放；電視面板可選台、切換校色彩條，並保留機殼環看、卡帶櫃、標籤黃頁、13 卷互動作品、42 卷教學影片、快轉、快退及連播。索引由 2,723,595 增至 2,723,818 bytes，行數由 45,131 增至 45,135。嘖嘖，連卡帶坐進去後要等幾秒都寫清楚了，這臺虛擬老電視比不少真機還講究操作禮數。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980",
+      "checked_at": "2026-12-12T22:31:08+08:00",
+      "title": "穆欣個案回顧入列，街頭疾走添小行星，卡帶也能直達分享",
+      "summary": "作品索引由 480 項增至 481 項，新增 1、移除 0，並有 2 個既有項目更新欄位。新增〈談判桌上的底氣｜穆欣牙醫個案討論回顧（HBR 共學會 17 期，24 分 3 秒，可下載原檔）〉，以 3D 教室重現十五段個案討論，包含五道投票、六組回覆、AI 壓力測試、原型人物對談與六點收尾。〈街頭疾走〉更新 title、summary、url、searchKeywords、searchText、updatedAt，入口改為經典版與《湖畔小行星》兩款像素滑板遊戲；後者包含三條路線、八堂訓練課、湖畔電台與自動示範。〈TAPE_DECK〉更新 summary、searchKeywords、searchText、updatedAt，擴為 14 卷互動作品、43 卷教學影片，加入《湖畔小行星》DEMO、穆欣牙醫 3D 教室的導演／自由視角，以及一鍵複製單集連結。索引由 2,723,595 增至 2,729,343 bytes，行數由 45,131 增至 45,262。哎呦喂，一晚之內牙醫個案、滑板小行星和老電視分享連結都擠進同一本索引，題材雖各走各的，卡帶櫃倒很勤快地替它們排好了位置。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/628d1a7872b75c5bfa250516f43fa8dfc97463b3",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "94204c3078d1bba4c88e4061a2b4312211912e41",
-          "new_sha": "dc4483b0349e79ec1c8df2f885078aeab5b5cc94",
-          "summary": "完整索引日初／目前版本比對：480→480 項，新增 0、移除 0、既有項目改動 1。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText、updatedAt，補入厚殼 16:9 曲面 CRT、五秒自動播放、電視面板、選台與校色彩條。檔案 2,723,595→2,723,818 bytes，45,131→45,135 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/3beb22408fef60e9dc3cb979c6dc9a0aa8d7c980"
+          "new_sha": "5711a7a0f66d5ca8c192bed0111d704771bbe252",
+          "summary": "完整索引日初／日終比對：480→481 項，新增 1、移除 0、日初既有項目改動 2。新增〈談判桌上的底氣｜穆欣牙醫個案討論回顧（HBR 共學會 17 期，24 分 3 秒，可下載原檔）〉；〈街頭疾走〉更新 title、summary、url、searchKeywords、searchText、updatedAt，改為經典版與《湖畔小行星》雙遊戲入口；〈TAPE_DECK〉更新 summary、searchKeywords、searchText、updatedAt，擴為 14 卷互動作品與 43 卷教學影片，並加入單集分享連結。檔案 2,723,595→2,729,343 bytes，45,131→45,262 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/628d1a7872b75c5bfa250516f43fa8dfc97463b3"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-12",
+    "captured_at": "2026-12-13",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -985,10 +985,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "dc4483b0349e79ec1c8df2f885078aeab5b5cc94",
-      "bytes": 2723818,
-      "lines": 45135,
-      "item_count": 480
+      "blob_sha": "5711a7a0f66d5ca8c192bed0111d704771bbe252",
+      "bytes": 2729343,
+      "lines": 45262,
+      "item_count": 481
     },
     "ga4": {
       "property_name": "537sonic.cc",
