@@ -6,10 +6,10 @@
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
     "date": "2026-12-14",
-    "commit": "3af54add513b582dd84951c1711c810741c60252",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/3af54add513b582dd84951c1711c810741c60252",
-    "message": "Cathay 12/15 handout v1.1: add opening branch-intel map prompt (P0) (#85)",
-    "summary_zh": "作品索引 484→485 項；新增國泰世華基層主管 AI 培訓講義，後續版本補入 12/2 分行情資互動地圖萬用提示詞。"
+    "commit": "172c761dfeea165a3c5d899e276605e8369ed976",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/172c761dfeea165a3c5d899e276605e8369ed976",
+    "message": "重做六地柏油材質與標線，讓逢甲夜市燈光和水膜依鋪面起伏反射",
+    "summary_zh": "作品索引 484→485 項；新增國泰世華主管 AI 培訓講義，更新台灣騎車市區公車版與 TAPE_DECK；文章索引 425→426 筆，新增 AI 複製能力與人際協作觀察。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -184,9 +184,9 @@
     },
     {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "dd8c192dd4d8cbfbbb6ccdf0370623946c9e9d02",
-      "bytes": 447702,
-      "lines": 9157
+      "blob_sha": "22370e69885e2b44a95433081e3ad4649845a4ad",
+      "bytes": 448853,
+      "lines": 9192
     },
     {
       "path": "works/taxonomy.json",
@@ -196,9 +196,9 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "d3c920859d58b6ad08ecc983dbb392f63398f59a",
-      "bytes": 2748856,
-      "lines": 45685,
+      "blob_sha": "ed10b05f119427a2f63bd1a6b466fd8030b7fe03",
+      "bytes": 2749249,
+      "lines": 45702,
       "item_count": 485
     }
   ],
@@ -978,23 +978,30 @@
       ]
     },
     {
-      "checked_at": "2026-12-14T09:55:11.693+08:00",
-      "title": "國泰世華主管 AI 培訓講義入列，開場地圖也補進最終版本",
-      "summary": "作品索引由 484 項增至 485 項，新增 1、移除 0，日初既有項目未見欄位改動。新增〈主管動手自己做：把一條流程帶回分行｜國泰世華基層主管 AI 培訓講義（12/15）〉；上午第二次更新把 12/2 分行情資互動地圖萬用提示詞補進開場，並保留八個單元、技能盤點庫 A 到 L 共 46 項及 A4 PDF。索引由 2,742,170 增至 2,748,856 bytes，行數由 45,569 增至 45,685。說來也有趣，一份講義早上才剛入列，二十多分鐘後又把開場路線交代得更清楚，索引只好跟著再記一次，但日記仍合併成今天這一筆。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/3af54add513b582dd84951c1711c810741c60252",
+      "checked_at": "2026-12-14T21:28:46+08:00",
+      "title": "市區公車騎進六地街景，Judy 入帶，寫輪眼文章也同日入列",
+      "summary": "作品索引由 484 項增至 485 項，新增 1、移除 0，並有 2 個既有項目更新欄位。新增〈主管動手自己做：把一條流程帶回分行｜國泰世華基層主管 AI 培訓講義（12/15）〉。〈台灣街頭騎車探險〉更新 summary、searchKeywords、searchText、updatedAt，加入六地街景的 3D 市區公車版、七種塗裝、點陣跑馬燈、乘客上車與晴雨切換；〈TAPE_DECK〉更新相同四個欄位，擴為 15 卷互動作品、47 卷教學影片，加入中英雙語的〈Judy 的下一步〉、單卷循環，並分開收錄台灣騎車經典版與市區公車版。文章索引由 425 筆增至 426 筆，新增〈同一站，隔了 23 天：當 AI 給了每個人寫輪眼，真正卡住我們的還是人的問題〉。作品索引由 2,742,170 增至 2,749,249 bytes、45,569 增至 45,702 行；文章索引由 447,702 增至 448,853 bytes、9,157 增至 9,192 行。嘖嘖，白天先把公車、雨傘、街景和卡帶一項項補齊，下午又多了一篇回頭看這 23 天的文章，這天的索引很有先做完再自我旁白的節奏。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/172c761dfeea165a3c5d899e276605e8369ed976",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "426d7a0bbab3183aa4cf608d62f57c6544f7c274",
-          "new_sha": "d3c920859d58b6ad08ecc983dbb392f63398f59a",
-          "summary": "完整索引日初／目前比對：484→485 項，新增 1、移除 0、日初既有項目改動 0。新增〈主管動手自己做：把一條流程帶回分行｜國泰世華基層主管 AI 培訓講義（12/15）〉；同日上午的後續提交更新此新增項目的 summary、searchKeywords、searchText、updatedAt，補入 12/2 分行情資互動地圖萬用提示詞。檔案 2,742,170→2,748,856 bytes，45,569→45,685 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/3af54add513b582dd84951c1711c810741c60252"
+          "new_sha": "ed10b05f119427a2f63bd1a6b466fd8030b7fe03",
+          "summary": "完整索引日初／日終比對：484→485 項，新增 1、移除 0、既有項目改動 2。新增〈主管動手自己做：把一條流程帶回分行｜國泰世華基層主管 AI 培訓講義（12/15）〉；〈台灣街頭騎車探險〉更新 summary、searchKeywords、searchText、updatedAt，加入六地街景的 3D 市區公車版、七種塗裝、點陣跑馬燈、乘客上車與晴雨切換；〈TAPE_DECK〉更新相同四個欄位，擴為 15 卷互動作品、47 卷教學影片，加入中英雙語〈Judy 的下一步〉與單卷循環，並分開收錄台灣騎車經典版及市區公車版。檔案 2,742,170→2,749,249 bytes，45,569→45,702 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/172c761dfeea165a3c5d899e276605e8369ed976"
+        },
+        {
+          "path": "share/blog/blog-index.json",
+          "old_sha": "dd8c192dd4d8cbfbbb6ccdf0370623946c9e9d02",
+          "new_sha": "22370e69885e2b44a95433081e3ad4649845a4ad",
+          "summary": "完整陣列日初／日終比對：425→426 筆，新增 1、移除 0、既有項目改動 0。新增〈同一站，隔了 23 天：當 AI 給了每個人寫輪眼，真正卡住我們的還是人的問題〉，摘要可核對到《台灣街頭騎車探險》23 天的畫面演進，以及複製能力、溝通、說服與領導力的討論。檔案 447,702→448,853 bytes，9,157→9,192 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/6db128ab8c8cf5c622edf93e7374a627d3e409c3"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-14",
+    "captured_at": "2026-12-15",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1005,10 +1012,10 @@
     },
     "blog_index": {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "dd8c192dd4d8cbfbbb6ccdf0370623946c9e9d02",
-      "bytes": 447702,
-      "lines": 9157,
-      "entries": 425
+      "blob_sha": "22370e69885e2b44a95433081e3ad4649845a4ad",
+      "bytes": 448853,
+      "lines": 9192,
+      "entries": 426
     },
     "works_taxonomy": {
       "path": "works/taxonomy.json",
@@ -1021,9 +1028,9 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "d3c920859d58b6ad08ecc983dbb392f63398f59a",
-      "bytes": 2748856,
-      "lines": 45685,
+      "blob_sha": "ed10b05f119427a2f63bd1a6b466fd8030b7fe03",
+      "bytes": 2749249,
+      "lines": 45702,
       "item_count": 485
     },
     "ga4": {
