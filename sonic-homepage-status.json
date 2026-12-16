@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-14",
-    "commit": "172c761dfeea165a3c5d899e276605e8369ed976",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/172c761dfeea165a3c5d899e276605e8369ed976",
-    "message": "重做六地柏油材質與標線，讓逢甲夜市燈光和水膜依鋪面起伏反射",
-    "summary_zh": "作品索引 484→485 項；新增國泰世華主管 AI 培訓講義，更新台灣騎車市區公車版與 TAPE_DECK；文章索引 425→426 筆，新增 AI 複製能力與人際協作觀察。"
+    "date": "2026-12-16",
+    "commit": "2823ce706c6fa2c03bc2af2888ec0ea3561d9fb9",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/2823ce706c6fa2c03bc2af2888ec0ea3561d9fb9",
+    "message": "保留騎車探險第 19 版原址，依裝置與騎乘表現選用獨立第 20 版 Demo",
+    "summary_zh": "作品索引維持 485 項；〈台灣街頭騎車探險〉補入第 19 版 192 公里環島耐力騎乘、獨立第 20 版入口、八首配樂與路況預判。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -196,9 +196,9 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "ed10b05f119427a2f63bd1a6b466fd8030b7fe03",
-      "bytes": 2749249,
-      "lines": 45702,
+      "blob_sha": "d7f1073281042068a73e664e413eb69f47782016",
+      "bytes": 2749627,
+      "lines": 45708,
       "item_count": 485
     }
   ],
@@ -998,10 +998,40 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/6db128ab8c8cf5c622edf93e7374a627d3e409c3"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-15T20:18:35+08:00",
+      "title": "台灣街頭騎車探險推進版本，索引先記下更新時間",
+      "summary": "作品索引維持 485 項，新增 0、移除 0，僅 1 個既有項目更新欄位。〈台灣街頭騎車探險〉只有 updatedAt 由 2026-12-14 21:28:41 改為 2026-12-15 20:18:23；完整索引日初與日終皆為 2,749,249 bytes、45,702 行，其他可比對欄位未變。看起來作品本體往前走了一段，索引這天只先把日期翻到新的一頁，能確認的也就到這裡。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/5513b1de3ec84e9a678be25c3642a4fc8abfbb88",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "ed10b05f119427a2f63bd1a6b466fd8030b7fe03",
+          "new_sha": "2b4497eb84bd30871bd9506a37145f93c4a2f2d0",
+          "summary": "完整索引日初／日終比對：485→485 項，新增 0、移除 0、既有項目改動 1。〈台灣街頭騎車探險〉僅更新 updatedAt，由 2026-12-14T21:28:41+08:00 改為 2026-12-15T20:18:23+08:00；summary、searchKeywords、searchText 與其他項目均未變。檔案維持 2,749,249 bytes、45,702 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/5513b1de3ec84e9a678be25c3642a4fc8abfbb88"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-16T07:22:45+08:00",
+      "title": "台灣街頭騎車探險接上環島耐力路線與第 20 版入口",
+      "summary": "作品索引維持 485 項，新增 0、移除 0，1 個既有項目更新欄位。〈台灣街頭騎車探險〉更新 summary、searchKeywords、searchText、updatedAt：第 19 版保留 192 公里環島耐力騎乘與自動放映，原入口可依裝置與騎乘表現進入獨立第 20 版，新增車頭、街景、路況回顧、八首沿途配樂，以及自動、標準、高畫質設定；摘要也明確寫出從行人招手與車輛打燈預判路況。索引由 2,749,249 增至 2,749,627 bytes，行數由 45,702 增至 45,708。哎呦喂，項目數一筆沒多，單一作品倒是從六地街景一路騎成 192 公里環線，索引只好默默替它多留六行。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/2823ce706c6fa2c03bc2af2888ec0ea3561d9fb9",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "2b4497eb84bd30871bd9506a37145f93c4a2f2d0",
+          "new_sha": "d7f1073281042068a73e664e413eb69f47782016",
+          "summary": "完整索引日初／目前比對：485→485 項，新增 0、移除 0、既有項目改動 1。〈台灣街頭騎車探險〉更新 summary、searchKeywords、searchText、updatedAt；新增可核對內容包括第 19 版 192 公里環島耐力騎乘與自動放映、獨立第 20 版入口、八首沿途配樂、自動／標準／高畫質設定，以及行人招手與車輛打燈的路況預判。檔案 2,749,249→2,749,627 bytes，45,702→45,708 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/2823ce706c6fa2c03bc2af2888ec0ea3561d9fb9"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-15",
+    "captured_at": "2026-12-16",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1028,9 +1058,9 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "ed10b05f119427a2f63bd1a6b466fd8030b7fe03",
-      "bytes": 2749249,
-      "lines": 45702,
+      "blob_sha": "d7f1073281042068a73e664e413eb69f47782016",
+      "bytes": 2749627,
+      "lines": 45708,
       "item_count": 485
     },
     "ga4": {
