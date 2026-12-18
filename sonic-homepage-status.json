@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-16",
-    "commit": "a0accf85d1f9823fc298b5ec7fdf1dc9cfc7890d",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/a0accf85d1f9823fc298b5ec7fdf1dc9cfc7890d",
-    "message": "更新《屋脊漫遊》Claude GLB 升級版為 13 款骨骼動畫 3D 居民角色（共 56 件 GLB）",
-    "summary_zh": "作品索引增至 488 項；新增審計部 AI Agent 講義與兩份龍華科大教材，並更新〈台灣街頭騎車探險〉及〈屋脊漫遊〉。"
+    "date": "2026-12-17",
+    "commit": "b0a0fc6f7676fd01476fd922365f6131c6a424f1",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/b0a0fc6f7676fd01476fd922365f6131c6a424f1",
+    "message": "新增元智大學圓弧塔樓 3D 模型介紹頁並登記 Works (#89)",
+    "summary_zh": "作品索引增至 489 項；新增〈元智大學圓弧塔樓｜用生成式 AI 從實景照片建出 3D 模型〉，可旋轉、切換視角、檢視白模並下載 GLB。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -196,10 +196,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "92715fe241519af234ad40fdb81d6564b4e5ba6a",
-      "bytes": 2767092,
-      "lines": 46058,
-      "item_count": 488
+      "blob_sha": "f67ed4c1de79181983e26eaecbeb740dfa6377b1",
+      "bytes": 2770886,
+      "lines": 46146,
+      "item_count": 489
     }
   ],
   "history": [
@@ -1028,10 +1028,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/a0accf85d1f9823fc298b5ec7fdf1dc9cfc7890d"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-17T17:32:53+08:00",
+      "title": "圓弧塔樓從實景照片長成可旋轉的 3D 模型",
+      "summary": "作品索引由 488 增至 489 項，新增 1、移除 0、既有項目改動 0。新增〈元智大學圓弧塔樓｜用生成式 AI 從實景照片建出 3D 模型〉：索引可核對到 ChatGPT Astra 6.3 以多張實景照片（含 Google 地圖實景）操作 Blender 建立管理學院圓弧塔樓的 GLB，頁面提供旋轉、視角切換、白模檢視與模型下載。索引版本由 2026.12.16 更新為 2026.12.17，generatedAt 更新為 2026-12-17T17:40:00+08:00；檔案由 2,767,092 增至 2,770,886 bytes，行數由 46,058 增至 46,146。嘖嘖，塔樓原本安安靜靜待在校園裡，這回多了一個能被轉來轉去、還能下載的數位分身；能確認的就是這些功能與索引內容，建模精度則不在本次追蹤檔案的驗證範圍內。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/b0a0fc6f7676fd01476fd922365f6131c6a424f1",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "92715fe241519af234ad40fdb81d6564b4e5ba6a",
+          "new_sha": "f67ed4c1de79181983e26eaecbeb740dfa6377b1",
+          "summary": "完整索引前後版本比對：488→489 項，新增 1、移除 0、既有項目改動 0。新增〈元智大學圓弧塔樓｜用生成式 AI 從實景照片建出 3D 模型〉；可核對欄位包括 title、summary、url、分類與標籤、searchKeywords、searchText、publishedAt、updatedAt。摘要記載以多張實景照片（含 Google 地圖實景）操作 Blender 建立 GLB，頁面可旋轉、切換視角、檢視白模並下載模型。索引版本 2026.12.16→2026.12.17，generatedAt 更新；檔案 2,767,092→2,770,886 bytes，46,058→46,146 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/b0a0fc6f7676fd01476fd922365f6131c6a424f1"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-17",
+    "captured_at": "2026-12-18",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1058,10 +1073,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "92715fe241519af234ad40fdb81d6564b4e5ba6a",
-      "bytes": 2767092,
-      "lines": 46058,
-      "item_count": 488
+      "blob_sha": "f67ed4c1de79181983e26eaecbeb740dfa6377b1",
+      "bytes": 2770886,
+      "lines": 46146,
+      "item_count": 489
     },
     "ga4": {
       "property_name": "537sonic.cc",
