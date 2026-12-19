@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-17",
-    "commit": "b0a0fc6f7676fd01476fd922365f6131c6a424f1",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/b0a0fc6f7676fd01476fd922365f6131c6a424f1",
-    "message": "新增元智大學圓弧塔樓 3D 模型介紹頁並登記 Works (#89)",
-    "summary_zh": "作品索引增至 489 項；新增〈元智大學圓弧塔樓｜用生成式 AI 從實景照片建出 3D 模型〉，可旋轉、切換視角、檢視白模並下載 GLB。"
+    "date": "2026-12-19",
+    "commit": "8ccad11988a5b57fde8dfa920aa20dbefbf19e0f",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/8ccad11988a5b57fde8dfa920aa20dbefbf19e0f",
+    "message": "修正《橘勢不妙》介紹頁與 Works 摘要文案為「介紹影片」",
+    "summary_zh": "作品索引增至 491 項；12 月 18 日新增一日三場 AI 教學互動大地圖，12 月 19 日新增《橘勢不妙》跨 AI 3D 漫遊遊戲並修正介紹影片用語。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -196,10 +196,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "f67ed4c1de79181983e26eaecbeb740dfa6377b1",
-      "bytes": 2770886,
-      "lines": 46146,
-      "item_count": 489
+      "blob_sha": "2ccc13669c0daa9d93f4abcf942e57c7eedb6e84",
+      "bytes": 2781495,
+      "lines": 46372,
+      "item_count": 491
     }
   ],
   "history": [
@@ -1043,10 +1043,40 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/b0a0fc6f7676fd01476fd922365f6131c6a424f1"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-18T21:58:54+08:00",
+      "title": "一日三場 AI 教學被攤成一張互動大地圖",
+      "summary": "作品索引由 489 增至 490 項，新增 1、移除 0、既有項目改動 0。新增〈一張大地圖、三塊拼圖｜2026.12.17 一日三場 AI 教學課程重建（審計部 × 龍華科大 × 元智 EMBA）〉：把審計部回流訓練、龍華科大 AI 職場應用與元智 EMBA《Workfabric AI：建構 AI 雙生》整理成互動大地圖，三塊拼圖可展開各場的 D3 五軌時間軸、教學設計、提示詞、課堂確認事項、ClassVote 資料與課後複習，並附三個獨立單場頁；索引也明載內容依逐字稿、對話匯出與 ClassVote 原始資料查驗，學員姓名已遮蔽。索引版本由 2026.12.17 更新為 2026.12.18，檔案由 2,770,886 增至 2,776,577 bytes，行數由 46,146 增至 46,262。哎呦喂，一天三場課原本各走各的，到了索引裡倒排成三塊拼圖，連哪些課堂上沒談到也一併留下。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/95ed7abd8eb84da44f54312b9da99e2291c6dbf5",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "f67ed4c1de79181983e26eaecbeb740dfa6377b1",
+          "new_sha": "d8daebf8e44a090acba09732eda15c79b2cfd48b",
+          "summary": "完整索引日初／日末比對：489→490 項，新增 1、移除 0、既有項目改動 0。新增〈一張大地圖、三塊拼圖｜2026.12.17 一日三場 AI 教學課程重建（審計部 × 龍華科大 × 元智 EMBA）〉；可核對欄位涵蓋 title、summary、url、分類與標籤、searchKeywords、searchText、publishedAt、updatedAt。摘要記載三場課的 D3 五軌時間軸、教學設計、提示詞、課堂確認事項、ClassVote 資料、課後複習與三個單場頁，並說明查驗來源及姓名遮蔽。索引版本 2026.12.17→2026.12.18；檔案 2,770,886→2,776,577 bytes，46,146→46,262 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/95ed7abd8eb84da44f54312b9da99e2291c6dbf5"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-19T07:58:37+08:00",
+      "title": "胖橘壓凹紅磚道，最後長成一座可玩的 3D 小鎮",
+      "summary": "作品索引由 490 增至 491 項，新增 1、移除 0、既有項目改動 0。新增〈《橘勢不妙》｜從一張胖橘壓凹紅磚道照片出發的跨 AI 3D 漫遊遊戲〉：索引記載作品由 AntiGravity 起步，經七輪審查後由 Claude 重構至 v6.3，包含變形地表與坐墊平台、21 種真 3D 業態、63 種社交鎮民、9 種玩法、5 種小鎮活動與 7 位跟著搬家的鎮民；頁面可直接試玩離線單檔 3D 遊戲並觀看介紹影片。同日後續提交把摘要用語修正為「介紹影片」。索引版本由 2026.12.18 更新為 2026.12.19，檔案由 2,776,577 增至 2,781,495 bytes，行數由 46,262 增至 46,372。說來也有趣，一張胖橘照片一路帶出整座小鎮，連影片該怎麼稱呼，索引最後也乖乖改得清清楚楚。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/8ccad11988a5b57fde8dfa920aa20dbefbf19e0f",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "d8daebf8e44a090acba09732eda15c79b2cfd48b",
+          "new_sha": "2ccc13669c0daa9d93f4abcf942e57c7eedb6e84",
+          "summary": "完整索引日初／目前版本比對：490→491 項，新增 1、移除 0、既有項目改動 0。新增〈《橘勢不妙》｜從一張胖橘壓凹紅磚道照片出發的跨 AI 3D 漫遊遊戲〉；可核對欄位涵蓋 title、summary、url、分類與標籤、searchKeywords、searchText、publishedAt、updatedAt。摘要列出 v6.3 的變形地表與坐墊平台、21 種真 3D 業態、63 種社交鎮民、9 種玩法、5 種小鎮活動、7 位跟著搬家的鎮民，以及離線單檔遊戲與介紹影片；同日末次提交將摘要用語修正為「介紹影片」。索引版本 2026.12.18→2026.12.19；檔案 2,776,577→2,781,495 bytes，46,262→46,372 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8ccad11988a5b57fde8dfa920aa20dbefbf19e0f"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-18",
+    "captured_at": "2026-12-19",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1073,10 +1103,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "f67ed4c1de79181983e26eaecbeb740dfa6377b1",
-      "bytes": 2770886,
-      "lines": 46146,
-      "item_count": 489
+      "blob_sha": "2ccc13669c0daa9d93f4abcf942e57c7eedb6e84",
+      "bytes": 2781495,
+      "lines": 46372,
+      "item_count": 491
     },
     "ga4": {
       "property_name": "537sonic.cc",
