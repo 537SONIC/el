@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-19",
-    "commit": "8ccad11988a5b57fde8dfa920aa20dbefbf19e0f",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/8ccad11988a5b57fde8dfa920aa20dbefbf19e0f",
-    "message": "修正《橘勢不妙》介紹頁與 Works 摘要文案為「介紹影片」",
-    "summary_zh": "作品索引增至 491 項；12 月 18 日新增一日三場 AI 教學互動大地圖，12 月 19 日新增《橘勢不妙》跨 AI 3D 漫遊遊戲並修正介紹影片用語。"
+    "date": "2026-12-20",
+    "commit": "83e9e33be0b783f827eebd9eb08be27b908015e2",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/83e9e33be0b783f827eebd9eb08be27b908015e2",
+    "message": "水墨行舟：網站版換成效能第二階段版本（畫面不變、播放更順） (#100)",
+    "summary_zh": "作品索引維持 492 項；〈水墨行舟〉只更新 updatedAt。來源提交驗證 296 張同種子逐像素比對差異為 0，並記錄網站版在指定筆電環境的每格處理時間下降。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -196,10 +196,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "2ccc13669c0daa9d93f4abcf942e57c7eedb6e84",
-      "bytes": 2781495,
-      "lines": 46372,
-      "item_count": 491
+      "blob_sha": "152ff5dfd3057daaf764491360688d05de1c6c51",
+      "bytes": 2786707,
+      "lines": 46480,
+      "item_count": 492
     }
   ],
   "history": [
@@ -1060,23 +1060,38 @@
       ]
     },
     {
-      "checked_at": "2026-12-19T07:58:37+08:00",
-      "title": "胖橘壓凹紅磚道，最後長成一座可玩的 3D 小鎮",
-      "summary": "作品索引由 490 增至 491 項，新增 1、移除 0、既有項目改動 0。新增〈《橘勢不妙》｜從一張胖橘壓凹紅磚道照片出發的跨 AI 3D 漫遊遊戲〉：索引記載作品由 AntiGravity 起步，經七輪審查後由 Claude 重構至 v6.3，包含變形地表與坐墊平台、21 種真 3D 業態、63 種社交鎮民、9 種玩法、5 種小鎮活動與 7 位跟著搬家的鎮民；頁面可直接試玩離線單檔 3D 遊戲並觀看介紹影片。同日後續提交把摘要用語修正為「介紹影片」。索引版本由 2026.12.18 更新為 2026.12.19，檔案由 2,776,577 增至 2,781,495 bytes，行數由 46,262 增至 46,372。說來也有趣，一張胖橘照片一路帶出整座小鎮，連影片該怎麼稱呼，索引最後也乖乖改得清清楚楚。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/8ccad11988a5b57fde8dfa920aa20dbefbf19e0f",
+      "checked_at": "2026-12-19T19:52:19+08:00",
+      "title": "胖橘與龍華教學歷程同日進入作品索引",
+      "summary": "作品索引由 490 增至 492 項，新增 2、移除 0、既有項目改動 0。新增〈《橘勢不妙》｜從一張胖橘壓凹紅磚道照片出發的跨 AI 3D 漫遊遊戲〉：索引記載作品由 AntiGravity 起步，經七輪審查後由 Claude 重構至 v6.3，包含 21 種真 3D 業態、63 種社交鎮民、9 種玩法、5 種小鎮活動與 7 位移動鎮民，並提供離線單檔遊戲及介紹影片。另新增〈AI 教具開發與多 Agent 協作｜龍華科大 12/19 教學歷程重建（D3 甬道＋主題匯流）〉：以逐字稿、白板、Gemini、AntiGravity 與交接資料重建當日教學歷程，頁面共 7 區、69 個節點，並整理 20 組精修提示詞與原始連結。索引版本由 2026.12.18 更新為 2026.12.19，檔案由 2,776,577 增至 2,786,707 bytes，行數由 46,262 增至 46,480。這一天也挺熱鬧，一邊是胖橘小鎮，一邊是教學歷程，兩件事各自成形，最後在同一份索引裡碰了面。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/f84f47d6c6756a1d8727b92e202dcedc799bc82a",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "d8daebf8e44a090acba09732eda15c79b2cfd48b",
-          "new_sha": "2ccc13669c0daa9d93f4abcf942e57c7eedb6e84",
-          "summary": "完整索引日初／目前版本比對：490→491 項，新增 1、移除 0、既有項目改動 0。新增〈《橘勢不妙》｜從一張胖橘壓凹紅磚道照片出發的跨 AI 3D 漫遊遊戲〉；可核對欄位涵蓋 title、summary、url、分類與標籤、searchKeywords、searchText、publishedAt、updatedAt。摘要列出 v6.3 的變形地表與坐墊平台、21 種真 3D 業態、63 種社交鎮民、9 種玩法、5 種小鎮活動、7 位跟著搬家的鎮民，以及離線單檔遊戲與介紹影片；同日末次提交將摘要用語修正為「介紹影片」。索引版本 2026.12.18→2026.12.19；檔案 2,776,577→2,781,495 bytes，46,262→46,372 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/8ccad11988a5b57fde8dfa920aa20dbefbf19e0f"
+          "new_sha": "502b3234c97499d281f599c5fe7c8c33beff799e",
+          "summary": "完整索引日初／日末版本比對：490→492 項，新增 2、移除 0、既有項目改動 0。新增〈《橘勢不妙》｜從一張胖橘壓凹紅磚道照片出發的跨 AI 3D 漫遊遊戲〉，可核對欄位涵蓋 title、summary、url、分類與標籤、searchKeywords、searchText、publishedAt、updatedAt；摘要列出 v6.3、21 種真 3D 業態、63 種社交鎮民、9 種玩法、5 種小鎮活動、7 位移動鎮民，以及離線單檔遊戲與介紹影片。新增〈AI 教具開發與多 Agent 協作｜龍華科大 12/19 教學歷程重建（D3 甬道＋主題匯流）〉，同樣可核對上述欄位；摘要列出 7 區、69 個節點、D3 甬道時間軸、四項教學行動與 20 組附原始連結的精修提示詞。索引版本 2026.12.18→2026.12.19；generatedAt 2026-12-18T21:53:59+08:00→2026-12-19T19:50:00+08:00；檔案 2,776,577→2,786,707 bytes，46,262→46,480 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/f84f47d6c6756a1d8727b92e202dcedc799bc82a"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-20T07:16:44+08:00",
+      "title": "水墨行舟畫面一格未動，播放負擔卻降了一截",
+      "summary": "作品索引維持 492 項，新增 0、移除 0，1 個既有項目更新欄位。〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉僅將 updatedAt 由 2026-12-04T09:04:14.0000000+08:00 更新為 2026-12-20T07:15:36.0000000+08:00；索引版本由 2026.12.19 更新為 2026.12.20。來源提交的完整差異另可確認，網站版換成效能第二階段版本；同種子逐像素比對 296 張差異為 0，在來源所列的 1345×841 筆電測量中，顯示卡每格由 14.5 降至 7.7 ms，主執行緒由 18.5 降至 8.8 ms。索引仍為 2,786,707 bytes、46,480 行。嗯，畫面一格沒改，索引還是得替這場幕後整理更新一次時間。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/83e9e33be0b783f827eebd9eb08be27b908015e2",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "502b3234c97499d281f599c5fe7c8c33beff799e",
+          "new_sha": "152ff5dfd3057daaf764491360688d05de1c6c51",
+          "summary": "完整索引前後版本比對：492→492 項，新增 0、移除 0、既有項目改動 1。〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉只有 updatedAt 欄位由 2026-12-04T09:04:14.0000000+08:00 改為 2026-12-20T07:15:36.0000000+08:00。索引版本 2026.12.19→2026.12.20；generatedAt 2026-12-19T19:50:00+08:00→2026-12-20T07:15:36+08:00；檔案維持 2,786,707 bytes、46,480 行。來源提交差異可確認網站版效能調整、296 張同種子逐像素比對差異 0，以及來源所列的 1345×841 筆電測量結果。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/83e9e33be0b783f827eebd9eb08be27b908015e2"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-19",
+    "captured_at": "2026-12-20",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1103,10 +1118,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "2ccc13669c0daa9d93f4abcf942e57c7eedb6e84",
-      "bytes": 2781495,
-      "lines": 46372,
-      "item_count": 491
+      "blob_sha": "152ff5dfd3057daaf764491360688d05de1c6c51",
+      "bytes": 2786707,
+      "lines": 46480,
+      "item_count": 492
     },
     "ga4": {
       "property_name": "537sonic.cc",
