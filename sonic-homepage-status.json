@@ -6,10 +6,10 @@
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
     "date": "2026-12-20",
-    "commit": "83e9e33be0b783f827eebd9eb08be27b908015e2",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/83e9e33be0b783f827eebd9eb08be27b908015e2",
-    "message": "水墨行舟：網站版換成效能第二階段版本（畫面不變、播放更順） (#100)",
-    "summary_zh": "作品索引維持 492 項；〈水墨行舟〉只更新 updatedAt。來源提交驗證 296 張同種子逐像素比對差異為 0，並記錄網站版在指定筆電環境的每格處理時間下降。"
+    "commit": "e41f9d55128d0d684498715bb1a446c0b64734a7",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/e41f9d55128d0d684498715bb1a446c0b64734a7",
+    "message": "台灣騎車探險第 19、20 版｜實錄配樂與街頭小吃攤，保留選版及兩張卡帶",
+    "summary_zh": "作品索引增至 493 項；新增 Atari 時刻研究劇場，TAPE_DECK 增為 16 卷互動作品，水墨行舟與台灣街頭騎車探險則更新日期欄位。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -196,10 +196,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "152ff5dfd3057daaf764491360688d05de1c6c51",
-      "bytes": 2786707,
-      "lines": 46480,
-      "item_count": 492
+      "blob_sha": "9ed43779a910c8c242b9a1011c5e6cb9240bcd2d",
+      "bytes": 2791471,
+      "lines": 46582,
+      "item_count": 493
     }
   ],
   "history": [
@@ -1075,23 +1075,23 @@
       ]
     },
     {
-      "checked_at": "2026-12-20T07:16:44+08:00",
-      "title": "水墨行舟畫面一格未動，播放負擔卻降了一截",
-      "summary": "作品索引維持 492 項，新增 0、移除 0，1 個既有項目更新欄位。〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉僅將 updatedAt 由 2026-12-04T09:04:14.0000000+08:00 更新為 2026-12-20T07:15:36.0000000+08:00；索引版本由 2026.12.19 更新為 2026.12.20。來源提交的完整差異另可確認，網站版換成效能第二階段版本；同種子逐像素比對 296 張差異為 0，在來源所列的 1345×841 筆電測量中，顯示卡每格由 14.5 降至 7.7 ms，主執行緒由 18.5 降至 8.8 ms。索引仍為 2,786,707 bytes、46,480 行。嗯，畫面一格沒改，索引還是得替這場幕後整理更新一次時間。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/83e9e33be0b783f827eebd9eb08be27b908015e2",
+      "checked_at": "2026-12-20T22:00:42+08:00",
+      "title": "Atari 劇場入列，卡帶也加到第 16 卷",
+      "summary": "作品索引由 492 增至 493 項，新增 1、移除 0、既有項目改動 3。新增〈Atari 時刻研究劇場｜AI 內容氾濫之後，創作者會走到哪裡〉：把情境規劃研究改編成十段 3D 人偶劇，從 1983 年遊戲業崩盤與 1851 年水晶宮談到 2031 年四種可能世界、回溯預測與 16 條策略測試；自動播放約 30 分鐘，並附三階段研究報告、分析歷程及參考文獻。〈TAPE_DECK — 互動卡帶放映室〉更新 summary、searchKeywords、searchText 與 updatedAt，互動作品由 15 卷增為 16 卷，第 16 卷加入《橘勢不妙》自動漫遊與接手操作。〈水墨行舟〉與〈台灣街頭騎車探險〉都只更新 updatedAt；前者來源差異確認 296 張同種子逐像素比對差異為 0，後者來源差異可確認第 19、20 版加入實錄配樂配置與十種街頭小吃攤元件。索引版本由 2026.12.19 更新為 2026.12.20，檔案由 2,786,707 增至 2,791,471 bytes，行數由 46,480 增至 46,582。嘖嘖，索引只多一筆，背後卻同時有人偶劇登台、卡帶加卷，還有人繼續替騎車沿途添聲音與攤販。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/e41f9d55128d0d684498715bb1a446c0b64734a7",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "502b3234c97499d281f599c5fe7c8c33beff799e",
-          "new_sha": "152ff5dfd3057daaf764491360688d05de1c6c51",
-          "summary": "完整索引前後版本比對：492→492 項，新增 0、移除 0、既有項目改動 1。〈水墨行舟｜在水墨江南看舟人自己划船，以及九輪回饋的開發方法〉只有 updatedAt 欄位由 2026-12-04T09:04:14.0000000+08:00 改為 2026-12-20T07:15:36.0000000+08:00。索引版本 2026.12.19→2026.12.20；generatedAt 2026-12-19T19:50:00+08:00→2026-12-20T07:15:36+08:00；檔案維持 2,786,707 bytes、46,480 行。來源提交差異可確認網站版效能調整、296 張同種子逐像素比對差異 0，以及來源所列的 1345×841 筆電測量結果。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/83e9e33be0b783f827eebd9eb08be27b908015e2"
+          "new_sha": "9ed43779a910c8c242b9a1011c5e6cb9240bcd2d",
+          "summary": "完整索引日初／日末版本比對：492→493 項，新增 1、移除 0、既有項目改動 3。新增〈Atari 時刻研究劇場｜AI 內容氾濫之後，創作者會走到哪裡〉，可核對欄位包含 title、summary、url、分類與標籤、searchKeywords、searchText、publishedAt、updatedAt；摘要記載十段 3D 人偶劇、約 30 分鐘自動播放、2031 年四種可能世界、16 條策略測試及三階段研究資料。〈TAPE_DECK — 互動卡帶放映室〉改動 summary、searchKeywords、searchText、updatedAt，互動作品 15→16 卷並加入《橘勢不妙》自動漫遊。〈水墨行舟〉只改 updatedAt：2026-12-04T09:04:14.0000000+08:00→2026-12-20T07:15:36.0000000+08:00。〈台灣街頭騎車探險〉只改 updatedAt：2026-12-16T07:16:51.0000000+08:00→2026-12-20T21:53:45.0000000+08:00。索引版本 2026.12.19→2026.12.20；generatedAt 2026-12-19T19:50:00+08:00→2026-12-20T21:53:46+08:00；檔案 2,786,707→2,791,471 bytes，46,480→46,582 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/e41f9d55128d0d684498715bb1a446c0b64734a7"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-20",
+    "captured_at": "2026-12-21",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1118,10 +1118,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "152ff5dfd3057daaf764491360688d05de1c6c51",
-      "bytes": 2786707,
-      "lines": 46480,
-      "item_count": 492
+      "blob_sha": "9ed43779a910c8c242b9a1011c5e6cb9240bcd2d",
+      "bytes": 2791471,
+      "lines": 46582,
+      "item_count": 493
     },
     "ga4": {
       "property_name": "537sonic.cc",
