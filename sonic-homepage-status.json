@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-20",
-    "commit": "e41f9d55128d0d684498715bb1a446c0b64734a7",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/e41f9d55128d0d684498715bb1a446c0b64734a7",
-    "message": "台灣騎車探險第 19、20 版｜實錄配樂與街頭小吃攤，保留選版及兩張卡帶",
-    "summary_zh": "作品索引增至 493 項；新增 Atari 時刻研究劇場，TAPE_DECK 增為 16 卷互動作品，水墨行舟與台灣街頭騎車探險則更新日期欄位。"
+    "date": "2026-12-22",
+    "commit": "87f370b9357944dc215d4ed4d11f5134c3ef43ec",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/87f370b9357944dc215d4ed4d11f5134c3ef43ec",
+    "message": "騎在台灣第 19、20 版｜逢甲路口停穩後等同行者全部通過再起步",
+    "summary_zh": "作品索引維持 493 項；〈台灣街頭騎車探險〉只有 updatedAt 更新。來源差異可確認手機觸控、夜市結伴過街與逢甲路口等待流程持續調整。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -184,9 +184,9 @@
     },
     {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "22370e69885e2b44a95433081e3ad4649845a4ad",
-      "bytes": 448853,
-      "lines": 9192
+      "blob_sha": "151441d043a501c543a64a5ae58467e15028545f",
+      "bytes": 450087,
+      "lines": 9227
     },
     {
       "path": "works/taxonomy.json",
@@ -196,9 +196,9 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "9ed43779a910c8c242b9a1011c5e6cb9240bcd2d",
-      "bytes": 2791471,
-      "lines": 46582,
+      "blob_sha": "355b586419b6a12f18afab2b17a0fb3aa53946f5",
+      "bytes": 2791555,
+      "lines": 46588,
       "item_count": 493
     }
   ],
@@ -1088,10 +1088,47 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/e41f9d55128d0d684498715bb1a446c0b64734a7"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-21T21:42:19+08:00",
+      "title": "新文章談怎麼被看見，騎在台灣也換了完整說法",
+      "summary": "文章索引由 426 增至 427 筆，新增 1、移除 0、既有文章改動 0。新增〈我要怎麼被看見？用歷史的眼光走進情境分析〉，刊載日期為 2026-12-21，標示 13 分鐘閱讀；摘要從 1983 年電玩崩盤與工業化裝飾藝術找線索，整理 AI 時代創作者如何被看見、四種情境及現在可先做的事。作品索引維持 493 項，新增 0、移除 0，1 個既有項目更新欄位：〈台灣街頭騎車探險〉改動 summary、searchKeywords、searchText、updatedAt，新摘要明列六地路況、112 站任選起點、288 家地方店、夜市人潮、路邊起步汽機車、街區任務與路況重播。作品索引由 2,791,471 增至 2,791,555 bytes，46,582 增至 46,588 行；文章索引由 448,853 增至 450,087 bytes，9,192 增至 9,227 行。看起來大有進展喔，一邊用歷史追問創作者怎麼被看見，一邊把環島路上的店、人和事件寫得更清楚，兩條線剛好都在補足『看見什麼』。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/979e046959bcf105ee1bff00fd889775bcad35e3",
+      "changes": [
+        {
+          "path": "share/blog/blog-index.json",
+          "old_sha": "22370e69885e2b44a95433081e3ad4649845a4ad",
+          "new_sha": "151441d043a501c543a64a5ae58467e15028545f",
+          "summary": "完整索引前後比對：426→427 筆，新增 1、移除 0、既有文章改動 0。新增〈我要怎麼被看見？用歷史的眼光走進情境分析〉；可核對欄位包含 slug、title、published_at、tags、topics、keywords、reading_time、summary、path、featured、date_status。文章標示 2026-12-21 刊載、13 分鐘閱讀，路徑為 articles/how-to-be-seen-scenario-analysis-ai-creators/。檔案 448,853→450,087 bytes，9,192→9,227 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/289e0c1f91bf098a93a96211276b62a2106b9009"
+        },
+        {
+          "path": "works/works-index.json",
+          "old_sha": "9ed43779a910c8c242b9a1011c5e6cb9240bcd2d",
+          "new_sha": "e865b066bda5af6fba50645c5be6dadc742dcbc3",
+          "summary": "完整索引日初／日末版本比對：493→493 項，新增 0、移除 0、既有項目改動 1。〈台灣街頭騎車探險｜3D 第一人稱與像素堆疊雙版本實作與 One-Shot 教學〉改動 summary、searchKeywords、searchText、updatedAt；新摘要可核對六地路況、112 站任選起點、288 家地方店、夜市人潮、路邊起步汽機車、街區任務及路況重播，updatedAt 由 2026-12-20T21:53:45.0000000+08:00 改為 2026-12-21T21:37:46.0000000+08:00。索引版本 2026.12.20→2026.12.21；generatedAt 2026-12-20T21:53:46+08:00→2026-12-21T21:37:47+08:00；檔案 2,791,471→2,791,555 bytes，46,582→46,588 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/979e046959bcf105ee1bff00fd889775bcad35e3"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-22T08:47:27+08:00",
+      "title": "騎在台灣繼續修路況，索引只動了更新時間",
+      "summary": "作品索引維持 493 項，新增 0、移除 0，1 個既有項目更新欄位。〈台灣街頭騎車探險｜3D 第一人稱與像素堆疊雙版本實作與 One-Shot 教學〉只有 updatedAt 由 2026-12-21T21:37:46.0000000+08:00 改為 2026-12-22T08:42:58.0000000+08:00；summary、關鍵字與項目數都沒有改。來源提交差異另可確認手機觸控操作配置、夜市三人結伴過街的停讓流程，以及逢甲情境在同行者全部通過前持續等待。索引仍為 2,791,555 bytes、46,588 行，版本由 2026.12.21 更新為 2026.12.22。說到底，路上的人還在慢慢調整，索引這回倒很克制，只替它換了一個時間。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/87f370b9357944dc215d4ed4d11f5134c3ef43ec",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "e865b066bda5af6fba50645c5be6dadc742dcbc3",
+          "new_sha": "355b586419b6a12f18afab2b17a0fb3aa53946f5",
+          "summary": "完整索引日初／目前版本比對：493→493 項，新增 0、移除 0、既有項目改動 1。〈台灣街頭騎車探險｜3D 第一人稱與像素堆疊雙版本實作與 One-Shot 教學〉只有 updatedAt 由 2026-12-21T21:37:46.0000000+08:00 改為 2026-12-22T08:42:58.0000000+08:00。索引版本 2026.12.21→2026.12.22；generatedAt 2026-12-21T21:37:47+08:00→2026-12-22T08:42:58+08:00；檔案維持 2,791,555 bytes、46,588 行。來源完整差異可確認手機觸控配置、夜市同行者依序過街與逢甲路口等待流程；索引正文沒有把這些程式改動寫成額外欄位。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/87f370b9357944dc215d4ed4d11f5134c3ef43ec"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-21",
+    "captured_at": "2026-12-22",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1102,10 +1139,10 @@
     },
     "blog_index": {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "22370e69885e2b44a95433081e3ad4649845a4ad",
-      "bytes": 448853,
-      "lines": 9192,
-      "entries": 426
+      "blob_sha": "151441d043a501c543a64a5ae58467e15028545f",
+      "bytes": 450087,
+      "lines": 9227,
+      "entries": 427
     },
     "works_taxonomy": {
       "path": "works/taxonomy.json",
@@ -1118,9 +1155,9 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "9ed43779a910c8c242b9a1011c5e6cb9240bcd2d",
-      "bytes": 2791471,
-      "lines": 46582,
+      "blob_sha": "355b586419b6a12f18afab2b17a0fb3aa53946f5",
+      "bytes": 2791555,
+      "lines": 46588,
       "item_count": 493
     },
     "ga4": {
