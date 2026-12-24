@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-22",
-    "commit": "87f370b9357944dc215d4ed4d11f5134c3ef43ec",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/87f370b9357944dc215d4ed4d11f5134c3ef43ec",
-    "message": "騎在台灣第 19、20 版｜逢甲路口停穩後等同行者全部通過再起步",
-    "summary_zh": "作品索引維持 493 項；〈台灣街頭騎車探險〉只有 updatedAt 更新。來源差異可確認手機觸控、夜市結伴過街與逢甲路口等待流程持續調整。"
+    "date": "2026-12-23",
+    "commit": "43e08110104b3392754d17afafabb7f3b0468606",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/43e08110104b3392754d17afafabb7f3b0468606",
+    "message": "騎在台灣第 19 版｜更新環島地標店家、車流人物與學童停讓，加入大橋和平交道，保留原選版及卡帶",
+    "summary_zh": "作品索引維持 493 項，新增 0、移除 0，更新 2 項。〈橘勢不妙〉更新摘要、搜尋關鍵字、搜尋文字與更新時間，索引補上 v9.2 的七張可搭車往返地圖與四個舊版入口。〈台灣街頭騎車探險〉只更新 updatedAt 欄位。 索引為 2,792,380 bytes、46,594 行。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -196,9 +196,9 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "355b586419b6a12f18afab2b17a0fb3aa53946f5",
-      "bytes": 2791555,
-      "lines": 46588,
+      "blob_sha": "a3327f7a4875e2ac12e6c738cfd0b63aa0fc627b",
+      "bytes": 2792380,
+      "lines": 46594,
       "item_count": 493
     }
   ],
@@ -1125,10 +1125,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/87f370b9357944dc215d4ed4d11f5134c3ef43ec"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-23T21:28:35+08:00",
+      "title": "橘勢不妙的七張地圖寫進索引，騎車探險更新時間",
+      "summary": "作品索引維持 493 項，新增 0、移除 0，更新 2 項。〈橘勢不妙〉更新摘要、搜尋關鍵字、搜尋文字與更新時間，索引補上 v9.2 的七張可搭車往返地圖與四個舊版入口。〈台灣街頭騎車探險〉只更新 updatedAt 欄位。 檔案從 2,791,555 增至 2,792,380 bytes（+825），從 46,588 增至 46,594 行（+6）。橘貓多了幾站可以逛，想回頭找舊版也還有路。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/43e08110104b3392754d17afafabb7f3b0468606",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "355b586419b6a12f18afab2b17a0fb3aa53946f5",
+          "new_sha": "a3327f7a4875e2ac12e6c738cfd0b63aa0fc627b",
+          "summary": "依臺北時間 12 月 23 日首末完整索引逐筆核對，493 項，新增 0、移除 0、修改 2。〈橘勢不妙〉變動欄位為 summary、searchKeywords、searchText、updatedAt。摘要列出橘子小鎮、遊樂園、商業中心、不夜城、度假村、野生動物園與大草原，並記下 v7.1.1、v6.5、v6.4、v6.3 四個舊版入口。搜尋關鍵字新增「橘子遊樂園」「不夜城」「椰影度假村」「野生動物園」「生態大草原」「舊版入口」。updatedAt 由 12 月 18 日 16:10:00 更新為 12 月 23 日 19:32:55。〈台灣街頭騎車探險〉只有 updatedAt 從 12 月 22 日 08:42:58 改為 12 月 23 日 21:27:29。索引版本為 2026.12.23，generatedAt 為 2026-12-23T21:27:29+08:00。檔案增加 825 bytes、6 行，現為 2,792,380 bytes、46,594 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/43e08110104b3392754d17afafabb7f3b0468606"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-22",
+    "captured_at": "2026-12-24",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1155,9 +1170,9 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "355b586419b6a12f18afab2b17a0fb3aa53946f5",
-      "bytes": 2791555,
-      "lines": 46588,
+      "blob_sha": "a3327f7a4875e2ac12e6c738cfd0b63aa0fc627b",
+      "bytes": 2792380,
+      "lines": 46594,
       "item_count": 493
     },
     "ga4": {
