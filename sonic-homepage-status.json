@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-23",
-    "commit": "43e08110104b3392754d17afafabb7f3b0468606",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/43e08110104b3392754d17afafabb7f3b0468606",
-    "message": "騎在台灣第 19 版｜更新環島地標店家、車流人物與學童停讓，加入大橋和平交道，保留原選版及卡帶",
-    "summary_zh": "作品索引維持 493 項，新增 0、移除 0，更新 2 項。〈橘勢不妙〉更新摘要、搜尋關鍵字、搜尋文字與更新時間，索引補上 v9.2 的七張可搭車往返地圖與四個舊版入口。〈台灣街頭騎車探險〉只更新 updatedAt 欄位。 索引為 2,792,380 bytes、46,594 行。"
+    "date": "2026-12-24",
+    "commit": "7de12b60766e74e252152f384cf1a3501435f184",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/7de12b60766e74e252152f384cf1a3501435f184",
+    "message": "新增元智大學 3D 模型館第七版介紹頁與 Works 索引，連到 Demo 2 的 36 件模型",
+    "summary_zh": "作品索引從 493 件增至 495 件。新來的是十二關的第一人稱限時遊戲《借過》，以及收錄 36 件模型、185 個視角的元智大學 3D 模型館第七版。卡帶放映室的互動卡帶從 16 卷增至 17 卷。3D 校園切到 9.2，可切換卡通與高精度模型，程式也補上三館、七館廊道的牆柱與淨高檢查。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -57,10 +57,64 @@
       "lines": 101
     },
     {
+      "path": "components/sonic-voxel-campus-hero/engine/campus-collision.js",
+      "blob_sha": "8b2fa7ccab6a7f78ae6734e4ef299eee6c9ed12b",
+      "bytes": 24231,
+      "lines": 658
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/campus-core.js",
+      "blob_sha": "a8aba1ea73aefa4eaab9d381a701ab4b8f237b8a",
+      "bytes": 5316,
+      "lines": 97
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/campus-life.js",
+      "blob_sha": "c2992db84d495a328cfbb3908b4cbb27d9b4cfcf",
+      "bytes": 31163,
+      "lines": 580
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/campus-map.js",
+      "blob_sha": "489254a04f6affd1ed7df49d70e9bf4d750e7fb9",
+      "bytes": 15776,
+      "lines": 330
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/navigation-clearance.js",
+      "blob_sha": "5c4b5e690e78fe51ae8812404090469336adb225",
+      "bytes": 1925,
+      "lines": 49
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/navigation-ground.js",
+      "blob_sha": "977972bbd7fe7e5d6c98fd0e3b046f7849df7feb",
+      "bytes": 83867,
+      "lines": 637
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/navigation-walk.js",
+      "blob_sha": "21c0bb99b3b2734eda35390e9301a135254e2ba1",
+      "bytes": 7431,
+      "lines": 167
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/walker-body.js",
+      "blob_sha": "1fe537c446506eda79a0f6afc8a4f24c009001c7",
+      "bytes": 4687,
+      "lines": 102
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/engine/walker-nav.js",
+      "blob_sha": "3ad435a7d76d145417812ffec14afd42bf87a2e0",
+      "bytes": 13188,
+      "lines": 357
+    },
+    {
       "path": "components/sonic-voxel-campus-hero/hero-scene.js",
-      "blob_sha": "4dec4a27f9c267275dec343f9c1d2b2244cfdb80",
-      "bytes": 40767,
-      "lines": 952
+      "blob_sha": "d25688990ff09da21a1efb60fb1263ad77619dcf",
+      "bytes": 42697,
+      "lines": 981
     },
     {
       "path": "components/sonic-voxel-campus-hero/home-integration.css",
@@ -82,9 +136,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/index.html",
-      "blob_sha": "2eb896eb44796d707076694cca00174578883932",
-      "bytes": 3946,
-      "lines": 60
+      "blob_sha": "8a141deb85184e04e3d67573322e169cab3e269c",
+      "bytes": 5098,
+      "lines": 81
     },
     {
       "path": "components/sonic-voxel-campus-hero/models/building1.js",
@@ -177,6 +231,90 @@
       "lines": 208
     },
     {
+      "path": "components/sonic-voxel-campus-hero/v9/campus.js",
+      "blob_sha": "659be04a7c2faf30db8bc69feec6223ece5dac88",
+      "bytes": 10231,
+      "lines": 250
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/decoder.js",
+      "blob_sha": "b4fc20739ac4b1beb8ce2b433596492c38983d2c",
+      "bytes": 29638,
+      "lines": 196
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/explore.css",
+      "blob_sha": "b4f985f6ecddd29e91942235e9b7621ed80c7c6e",
+      "bytes": 2380,
+      "lines": 27
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/explore.js",
+      "blob_sha": "06d8fd44059ad05c4601fa66075595462f40b7e0",
+      "bytes": 11249,
+      "lines": 204
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/geo.js",
+      "blob_sha": "42bc8b4ff1bb70a6379a5c35c3928a6e971a4a3c",
+      "bytes": 183466,
+      "lines": 61
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/interactive-target.js",
+      "blob_sha": "d16d4144fba7c230b9ac5f61be98de0a82020e0d",
+      "bytes": 1934,
+      "lines": 41
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/motion/motion.js",
+      "blob_sha": "b398e3af31a9c6ef41fd187d78f8d6bb31ef5ec5",
+      "bytes": 3830,
+      "lines": 88
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/move-pass.js",
+      "blob_sha": "cd9fe8bc172e222c7a5e1be32b77d6e5fbb9d471",
+      "bytes": 3361,
+      "lines": 86
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/repair.js",
+      "blob_sha": "f3364aef26cc996e0f420f24fcac245beb9726a9",
+      "bytes": 2393,
+      "lines": 45
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/roofs.js",
+      "blob_sha": "5be1b1a8053af7f1678772de21b26890f62bd227",
+      "bytes": 9842,
+      "lines": 17
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/static-pass.js",
+      "blob_sha": "f8375de7180414ec9cb2f16032ba3b5da2c7d8e6",
+      "bytes": 3454,
+      "lines": 68
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/vendor/BufferGeometryUtils.js",
+      "blob_sha": "cc3e4ef8ea6f15c52e7cf132b7292632f6dcad10",
+      "bytes": 31768,
+      "lines": 1374
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/vendor/OrbitControls.js",
+      "blob_sha": "d21c1eb9d05d262537738ccd75e0ec67fc876418",
+      "bytes": 32250,
+      "lines": 1533
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/vendor/three.module.min.js",
+      "blob_sha": "97f39bfd70c9ccbe661bfeba06794cf89065ba38",
+      "bytes": 677935,
+      "lines": 7
+    },
+    {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
       "bytes": 57789,
@@ -196,10 +334,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "a3327f7a4875e2ac12e6c738cfd0b63aa0fc627b",
-      "bytes": 2792380,
-      "lines": 46594,
-      "item_count": 493
+      "blob_sha": "411c6ab6a43c76c33a93f4c99841b73e7d6b49fb",
+      "bytes": 2801063,
+      "lines": 46802,
+      "item_count": 495
     }
   ],
   "history": [
@@ -1140,10 +1278,200 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/43e08110104b3392754d17afafabb7f3b0468606"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-24T15:31:14+08:00",
+      "title": "《借過》和模型館入列，校園走到 9.2",
+      "summary": "作品索引從 493 件增至 495 件。新來的是十二關的第一人稱限時遊戲《借過》，以及收錄 36 件模型、185 個視角的元智大學 3D 模型館第七版。卡帶放映室的互動卡帶從 16 卷增至 17 卷。3D 校園切到 9.2，可切換卡通與高精度模型，程式也補上三館、七館廊道的牆柱與淨高檢查。 校園元件新增 23 個檔案、修改 2 個。作品索引增加 8,683 bytes、208 行。一天裡既有人趕捷運，也有人開始仔細量走廊。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/7de12b60766e74e252152f384cf1a3501435f184",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "a3327f7a4875e2ac12e6c738cfd0b63aa0fc627b",
+          "new_sha": "411c6ab6a43c76c33a93f4c99841b73e7d6b49fb",
+          "summary": "完整索引日初與日末逐筆核對，493→495 件，新增 2、移除 0、修改 2。新增《借過》｜十二段趕路的第一人稱限時遊戲，以及「元智大學 3D 模型館｜36 件校園模型、185 個視角」。既有的《元智 3D 校園實驗室》與《TAPE_DECK — 互動卡帶放映室》都更新 summary、searchKeywords、searchText、updatedAt。前者的摘要補上卡通／高精度模型切換及角色穿越窄路，更新時間從 10 月 23 日 16:00 改為 12 月 24 日 13:44:32。後者的摘要更新互動卡帶 16→17 卷、第 15 卷為環島自動放映、第 17 卷為《騎在台灣》第 21 版，教學影片維持 47 卷，更新時間從 12 月 20 日 10:46:14 改為 12 月 24 日 11:00:55。索引版本 2026.12.23→2026.12.24，generatedAt 改為 2026-12-24T15:27:49+08:00。檔案 2,792,380→2,801,063 bytes（+8,683），46,594→46,802 行（+208）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/7de12b60766e74e252152f384cf1a3501435f184"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/campus-collision.js",
+          "old_sha": null,
+          "new_sha": "8b2fa7ccab6a7f78ae6734e4ef299eee6c9ed12b",
+          "summary": "以模型剖面與靜態障礙檢查碰撞，9.2 加入廊道牆柱的碰撞範圍。 24,231 bytes、658 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8c96862480c906ec5ee7bf31234127719bf0647d"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/campus-core.js",
+          "old_sha": null,
+          "new_sha": "a8aba1ea73aefa4eaab9d381a701ab4b8f237b8a",
+          "summary": "新增共用校園入口，負責組裝場景、建物與碰撞系統。 5,316 bytes、97 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/campus-life.js",
+          "old_sha": null,
+          "new_sha": "c2992db84d495a328cfbb3908b4cbb27d9b4cfcf",
+          "summary": "將人潮、車流與天氣邏輯接到共用地理座標及步行路網，9.2 調整角色移動檢查。 31,163 bytes、580 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8c96862480c906ec5ee7bf31234127719bf0647d"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/campus-map.js",
+          "old_sha": null,
+          "new_sha": "489254a04f6affd1ed7df49d70e9bf4d750e7fb9",
+          "summary": "匯入第九版校園、地形及屋頂資料，建立場景單位與公尺座標之間的轉換。 15,776 bytes、330 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8c96862480c906ec5ee7bf31234127719bf0647d"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/navigation-clearance.js",
+          "old_sha": null,
+          "new_sha": "5c4b5e690e78fe51ae8812404090469336adb225",
+          "summary": "新增步道通行淨寬、角色半徑選擇和移動取樣間距檢查。 1,925 bytes、49 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/navigation-ground.js",
+          "old_sha": null,
+          "new_sha": "977972bbd7fe7e5d6c98fd0e3b046f7849df7feb",
+          "summary": "加入由 8.1 地景產生的障礙座標與靜態障礙註冊。 83,867 bytes、637 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/navigation-walk.js",
+          "old_sha": null,
+          "new_sha": "21c0bb99b3b2734eda35390e9301a135254e2ba1",
+          "summary": "建立連接館舍、步道與中央圓環的步行路網，並提供鄰近可走位置查詢。 7,431 bytes、167 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/walker-body.js",
+          "old_sha": null,
+          "new_sha": "1fe537c446506eda79a0f6afc8a4f24c009001c7",
+          "summary": "依 12 位角色模型建立身體外框，加入三館、七館廊道牆柱與板底淨高檢查。 4,687 bytes、102 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8c96862480c906ec5ee7bf31234127719bf0647d"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/walker-nav.js",
+          "old_sha": null,
+          "new_sha": "3ad435a7d76d145417812ffec14afd42bf87a2e0",
+          "summary": "加入共用尋路，依角色半徑與步道淨寬評估路段，轉角分段檢查。 13,188 bytes、357 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8c96862480c906ec5ee7bf31234127719bf0647d"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/hero-scene.js",
+          "old_sha": "4dec4a27f9c267275dec343f9c1d2b2244cfdb80",
+          "new_sha": "d25688990ff09da21a1efb60fb1263ad77619dcf",
+          "summary": "改接共用校園場景、視角與渲染模組，9.2 依角色尺寸調整大小、碰撞與跟隨鏡頭。 40,767→42,697 bytes、952→981 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8c96862480c906ec5ee7bf31234127719bf0647d"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/index.html",
+          "old_sha": "2eb896eb44796d707076694cca00174578883932",
+          "new_sha": "8a141deb85184e04e3d67573322e169cab3e269c",
+          "summary": "加入第九版介面樣式、本地模組映射與場景預載，入口腳本切到 9.2。 3,946→5,098 bytes、60→81 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/8c96862480c906ec5ee7bf31234127719bf0647d"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/campus.js",
+          "old_sha": null,
+          "new_sha": "659be04a7c2faf30db8bc69feec6223ece5dac88",
+          "summary": "以中央圓環為共同原點載入兩種精度的校園模型，沿用同一套鏡頭控制。 10,231 bytes、250 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/decoder.js",
+          "old_sha": null,
+          "new_sha": "b4fc20739ac4b1beb8ce2b433596492c38983d2c",
+          "summary": "加入 meshoptimizer 0.23 的 MeshoptDecoder，供場景模型解碼。 29,638 bytes、196 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/explore.css",
+          "old_sha": null,
+          "new_sha": "b4f985f6ecddd29e91942235e9b7621ed80c7c6e",
+          "summary": "加入校園瀏覽介面的排版與控制項樣式。 2,380 bytes、27 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/explore.js",
+          "old_sha": null,
+          "new_sha": "06d8fd44059ad05c4601fa66075595462f40b7e0",
+          "summary": "加入校準機位、步行與自由視角控制，並調整近處名牌顯示。 11,249 bytes、204 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/geo.js",
+          "old_sha": null,
+          "new_sha": "42bc8b4ff1bb70a6379a5c35c3928a6e971a4a3c",
+          "summary": "加入 8.1 校準機位、校園地形與步行剖面資料，定義以公尺為單位的共同原點。 183,466 bytes、61 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/interactive-target.js",
+          "old_sha": null,
+          "new_sha": "d16d4144fba7c230b9ac5f61be98de0a82020e0d",
+          "summary": "移動視角以螢幕解析度繪製，靜止視角、校準機位與 PNG 匯出保留完整解析度。 1,934 bytes、41 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/motion/motion.js",
+          "old_sha": null,
+          "new_sha": "b398e3af31a9c6ef41fd187d78f8d6bb31ef5ec5",
+          "summary": "加入移動時使用的低細節地圖，沿用場景的公尺座標。 3,830 bytes、88 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/move-pass.js",
+          "old_sha": null,
+          "new_sha": "cd9fe8bc172e222c7a5e1be32b77d6e5fbb9d471",
+          "summary": "移動時以低細節場景繪製遠景，近處建物和動態物件共用深度緩衝。 3,361 bytes、86 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/repair.js",
+          "old_sha": null,
+          "new_sha": "f3364aef26cc996e0f420f24fcac245beb9726a9",
+          "summary": "加入一館西北角磚柱與西側窗框的位置修正。 2,393 bytes、45 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/roofs.js",
+          "old_sha": null,
+          "new_sha": "5be1b1a8053af7f1678772de21b26890f62bd227",
+          "summary": "加入兩種精度共用的 8.1 屋頂支撐面資料。 9,842 bytes、17 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/static-pass.js",
+          "old_sha": null,
+          "new_sha": "f8375de7180414ec9cb2f16032ba3b5da2c7d8e6",
+          "summary": "鏡頭靜止時重用靜態場景與深度資料，仍逐幀繪製角色、車流與事件。 3,454 bytes、68 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/vendor/BufferGeometryUtils.js",
+          "old_sha": null,
+          "new_sha": "cc3e4ef8ea6f15c52e7cf132b7292632f6dcad10",
+          "summary": "加入 Three.js 幾何工具模組，供校園場景合併網格。 31,768 bytes、1,374 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/vendor/OrbitControls.js",
+          "old_sha": null,
+          "new_sha": "d21c1eb9d05d262537738ccd75e0ec67fc876418",
+          "summary": "加入 Three.js 軌道控制模組，提供旋轉、縮放與平移。 32,250 bytes、1,533 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/vendor/three.module.min.js",
+          "old_sha": null,
+          "new_sha": "97f39bfd70c9ccbe661bfeba06794cf89065ba38",
+          "summary": "加入本地 Three.js 模組，供校園入口的模組映射載入。 677,935 bytes、7 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/eedb1aaae27295fcac4c21553f0d849b9e3bc6eb"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-24",
+    "captured_at": "2026-12-25",
     "homepage": {
       "path": "index.html",
       "blob_sha": "1de24a9e91d5754e3f0002dc802303417fbb35c4",
@@ -1170,10 +1498,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "a3327f7a4875e2ac12e6c738cfd0b63aa0fc627b",
-      "bytes": 2792380,
-      "lines": 46594,
-      "item_count": 493
+      "blob_sha": "411c6ab6a43c76c33a93f4c99841b73e7d6b49fb",
+      "bytes": 2801063,
+      "lines": 46802,
+      "item_count": 495
     },
     "ga4": {
       "property_name": "537sonic.cc",
