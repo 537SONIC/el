@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-26",
-    "commit": "e07a9a1018c302325d7460842412bb36af20bda7",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/e07a9a1018c302325d7460842412bb36af20bda7",
-    "message": "Merge pull request #123 from 537SONIC/claude/project-thread-a86ko0",
-    "summary_zh": "作品索引從 497 件增至 498 件，新增《空氣投籃》，沒有移除作品或修改既有項目。介紹頁登記了 12 個生活場景與 96 種投擲物，襪子、香蕉皮和紙飛機都能拿來投。"
+    "date": "2026-12-27",
+    "commit": "40aa9afdec02fa63d6b9293994983161d06046e3",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/40aa9afdec02fa63d6b9293994983161d06046e3",
+    "message": "Release TRA Papercraft Railway V2: swap live play, add trilingual comparison page, update 537 PLAY & Works",
+    "summary_zh": "作品索引從 500 件增至 502 件，新增 537 PLAY × 537 TV 遊戲室（25 款遊戲、33 個版本）與《臺灣紙雕鐵道 V2》三語版本比較頁。另有 4 件更新，包括《屋脊漫遊》無限延伸版、《山城五三七中學》v3、SONICAST 第 4 集，以及把《屋脊漫遊》和 SONICAST 新一集收進去的卡帶放映室。索引增加 11,357 bytes、243 行。這回要找個地方坐下來，光選卡帶就可以挑一會兒。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -376,10 +376,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "33939e79f8ed079de197f81cf9f03939d222be3d",
-      "bytes": 2815669,
-      "lines": 47137,
-      "item_count": 498
+      "blob_sha": "dc0b23f55b1cecf2a0f2f4f026d2afacdff39140",
+      "bytes": 2836881,
+      "lines": 47603,
+      "item_count": 502
     }
   ],
   "history": [
@@ -1681,23 +1681,38 @@
       ]
     },
     {
-      "checked_at": "2026-12-26T08:32:23+08:00",
-      "title": "《空氣投籃》入列，作品索引來到 498 件",
-      "summary": "作品索引從 497 件增至 498 件，新增《空氣投籃》，沒有移除作品或修改既有項目。介紹頁登記了 12 個生活場景與 96 種投擲物，襪子、香蕉皮和紙飛機都能拿來投。 索引增加 4,066 bytes、104 行。手邊沒有籃球，這回倒也不耽誤開打。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/e07a9a1018c302325d7460842412bb36af20bda7",
+      "checked_at": "2026-12-26T18:43:28+08:00",
+      "title": "管理學連續劇和雙人偶加入索引，騎在台灣換到第 23 版",
+      "summary": "作品索引從 497 件增至 500 件，新增 3 件、更新 3 件。除了早上入列的《空氣投籃》，下午又加了 CM108G 八集 3D 互動連續劇《Become Judy》，以及《Fiona × Annie》手繪 Live2D 雙人偶工坊。《橘勢不妙》索引更新到 v10.0，《騎在台灣》補記第 23 版，放映室第 15 卷也改播第 23 版的環島騎乘。索引增加 13,921 bytes、327 行。早上還在拿襪子投籃，下午已經有人開始替手繪人偶補關節了。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/720416b8d593767cc31f328aa45fb1f5fb1450f3",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "a4af9b0b0513cb082fa60c1ae23b2fac9a3d7343",
-          "new_sha": "33939e79f8ed079de197f81cf9f03939d222be3d",
-          "summary": "完整索引日初與目前版本逐筆核對，497→498 件，新增 1、移除 0、既有項目修改 0。新增〈《空氣投籃》｜把家裡走廊投成冠軍賽的 3D 小遊戲〉。摘要記載 12 個場景、96 種可投擲物與各自的重量、阻力及彈性。索引版本 2026.12.25→2026.12.26，generatedAt 為 2026-12-26T08:29:28+08:00。檔案 2,811,603→2,815,669 bytes（+4,066），47,033→47,137 行（+104）。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/e07a9a1018c302325d7460842412bb36af20bda7"
+          "new_sha": "e2c68203d4026c3b20c0c142bc4931b194494316",
+          "summary": "逐筆核對日初與日末的完整索引。497→500 件，新增 3、移除 0、修改 3。新增《空氣投籃》（12 個場景、96 種投擲物）、CM108G《Become Judy》（8 集、190 幕、36 分鐘、17 個互動決策檢核點）、《Fiona × Annie》手繪 Live2D 雙人可動人偶工坊（雙人同台錄影與四步製作指南）。《橘勢不妙》、《台灣街頭騎車探險》及《TAPE_DECK — 互動卡帶放映室》都更新 summary、searchKeywords、searchText、updatedAt。《橘勢不妙》補記 v10.0 的鍵盤、觸控及手把操作、手機搖桿、21 個關卡與 v9.2.1 舊版入口，updatedAt 為 11:56:41。《台灣街頭騎車探險》加入第 23 版雨夜倒影、後照鏡與街景的繪製調整，updatedAt 為 18:24:09。放映室第 15 卷改播第 23 版環島騎乘，仍有 18 卷互動作品、47 卷教學影片，updatedAt 為 18:24:10。索引版本為 2026.12.26，generatedAt 為 2026-12-26T18:24:10+08:00。檔案 2,811,603→2,825,524 bytes（+13,921），47,033→47,360 行（+327）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/720416b8d593767cc31f328aa45fb1f5fb1450f3"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-27T08:50:29+08:00",
+      "title": "遊戲室和紙雕鐵道 V2 入列，作品索引達 502 件",
+      "summary": "作品索引從 500 件增至 502 件，新增 537 PLAY × 537 TV 遊戲室（25 款遊戲、33 個版本）與《臺灣紙雕鐵道 V2》三語版本比較頁。另有 4 件更新，包括《屋脊漫遊》無限延伸版、《山城五三七中學》v3、SONICAST 第 4 集，以及把《屋脊漫遊》和 SONICAST 新一集收進去的卡帶放映室。索引增加 11,357 bytes、243 行。這回要找個地方坐下來，光選卡帶就可以挑一會兒。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/40aa9afdec02fa63d6b9293994983161d06046e3",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "e2c68203d4026c3b20c0c142bc4931b194494316",
+          "new_sha": "dc0b23f55b1cecf2a0f2f4f026d2afacdff39140",
+          "summary": "逐筆核對日初與目前的完整索引。500→502 件，新增 2、移除 0、修改 4。新增「537 PLAY × 537 TV｜SONIC 遊戲室」（25 款遊戲、33 個版本，可在示範中接手）與《臺灣紙雕鐵道 V2》（三語 V1／V2 對照，摘要記載 193 站、27 座地標、4 款列車與手動駕駛）。《山城五三七中學：下課五秒搶麻辣牛肉麵》、《屋脊漫遊》與《TAPE_DECK — 互動卡帶放映室》均更新 summary、searchKeywords、searchText、updatedAt。《山城五三七中學》補記 v3 的自動衝刺、彎道輔助、雙指觸控、手把與六大關卡，索引 updatedAt 記為 12 月 26 日 19:00，來源提交在 12 月 27 日。《屋脊漫遊》新增無限延伸版說明（12 個主題、650 格街區，同時保留 12 格），updatedAt 為 01:46:32。放映室補上第 19 卷互動卡帶《屋脊漫遊》及第 48 卷影音卡帶〈空屋裡的早班公車〉，兩類各增 1 卷，updatedAt 為 02:01:16。SONICAST《我的上司是喪屍》另更新 title，與 summary、searchKeywords、searchText、updatedAt 一同反映已上映集數由 3 增至 4，全劇仍為 8 集，updatedAt 為 01:01:25。索引版本為 2026.12.27，generatedAt 為 2026-12-27T08:38:29+08:00。檔案 2,825,524→2,836,881 bytes（+11,357），47,360→47,603 行（+243）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/40aa9afdec02fa63d6b9293994983161d06046e3"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-26",
+    "captured_at": "2026-12-27",
     "homepage": {
       "path": "index.html",
       "blob_sha": "a8d97f94637b91467070138488ab8120e3a23814",
@@ -1724,10 +1739,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "33939e79f8ed079de197f81cf9f03939d222be3d",
-      "bytes": 2815669,
-      "lines": 47137,
-      "item_count": 498
+      "blob_sha": "dc0b23f55b1cecf2a0f2f4f026d2afacdff39140",
+      "bytes": 2836881,
+      "lines": 47603,
+      "item_count": 502
     },
     "ga4": {
       "property_name": "537sonic.cc",
