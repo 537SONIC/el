@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-27",
-    "commit": "40aa9afdec02fa63d6b9293994983161d06046e3",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/40aa9afdec02fa63d6b9293994983161d06046e3",
-    "message": "Release TRA Papercraft Railway V2: swap live play, add trilingual comparison page, update 537 PLAY & Works",
-    "summary_zh": "作品索引從 500 件增至 502 件，新增 537 PLAY × 537 TV 遊戲室（25 款遊戲、33 個版本）與《臺灣紙雕鐵道 V2》三語版本比較頁。另有 4 件更新，包括《屋脊漫遊》無限延伸版、《山城五三七中學》v3、SONICAST 第 4 集，以及把《屋脊漫遊》和 SONICAST 新一集收進去的卡帶放映室。索引增加 11,357 bytes、243 行。這回要找個地方坐下來，光選卡帶就可以挑一會兒。"
+    "date": "2026-12-28",
+    "commit": "b526628c1c913985e07f12545bcd78802b1f986e",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/b526628c1c913985e07f12545bcd78802b1f986e",
+    "message": "《屋脊漫遊》無限延伸版第 2 版：入口頁、537 PLAY 第 49 卷與說明頁 (#141)",
+    "summary_zh": "作品索引維持 502 件，更新 2 件。《空氣投籃》v4 從 96 種投擲物增至 110 種，另新增 12 種容器。《屋脊漫遊》無限延伸版第 2 版補記 17 項程式檢查、貓腳與影子修正，以及積水和動態光線。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -364,9 +364,9 @@
     },
     {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "151441d043a501c543a64a5ae58467e15028545f",
-      "bytes": 450087,
-      "lines": 9227
+      "blob_sha": "b5f5303f974962ac8b6d8fbc74e972a12ee87b3b",
+      "bytes": 451562,
+      "lines": 9262
     },
     {
       "path": "works/taxonomy.json",
@@ -376,9 +376,9 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "dc0b23f55b1cecf2a0f2f4f026d2afacdff39140",
-      "bytes": 2836881,
-      "lines": 47603,
+      "blob_sha": "257992a84792c303f9153ba34b89e3d94d0b2d9d",
+      "bytes": 2837298,
+      "lines": 47613,
       "item_count": 502
     }
   ],
@@ -1696,10 +1696,10 @@
       ]
     },
     {
-      "checked_at": "2026-12-27T08:50:29+08:00",
-      "title": "遊戲室和紙雕鐵道 V2 入列，作品索引達 502 件",
-      "summary": "作品索引從 500 件增至 502 件，新增 537 PLAY × 537 TV 遊戲室（25 款遊戲、33 個版本）與《臺灣紙雕鐵道 V2》三語版本比較頁。另有 4 件更新，包括《屋脊漫遊》無限延伸版、《山城五三七中學》v3、SONICAST 第 4 集，以及把《屋脊漫遊》和 SONICAST 新一集收進去的卡帶放映室。索引增加 11,357 bytes、243 行。這回要找個地方坐下來，光選卡帶就可以挑一會兒。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/40aa9afdec02fa63d6b9293994983161d06046e3",
+      "checked_at": "2026-12-27T11:54:53+08:00",
+      "title": "遊戲室與紙雕鐵道入列，文章也多了一篇",
+      "summary": "作品索引從 500 件增至 502 件，新增 537 PLAY × 537 TV 遊戲室（25 款遊戲、33 個版本）與《臺灣紙雕鐵道 V2》三語版本比較頁。另有 4 件更新，包括《屋脊漫遊》無限延伸版、《山城五三七中學》v3、SONICAST 第 4 集，以及把《屋脊漫遊》和 SONICAST 新一集收進去的卡帶放映室。索引增加 11,357 bytes、243 行。文章索引由 427 筆增至 428 筆，新增〈多媒體創作黃金年代的開頭：從一則 AI 遊戲平台邀約，看流程管理、造局者價值與 Flash 年代的啟示〉。光選卡帶就可以挑一會兒，今天還多了一篇談作品怎麼被看見的文章。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/ac1c544ed56a5b2f809a28844c149b85e4a4706e",
       "changes": [
         {
           "path": "works/works-index.json",
@@ -1707,12 +1707,34 @@
           "new_sha": "dc0b23f55b1cecf2a0f2f4f026d2afacdff39140",
           "summary": "逐筆核對日初與目前的完整索引。500→502 件，新增 2、移除 0、修改 4。新增「537 PLAY × 537 TV｜SONIC 遊戲室」（25 款遊戲、33 個版本，可在示範中接手）與《臺灣紙雕鐵道 V2》（三語 V1／V2 對照，摘要記載 193 站、27 座地標、4 款列車與手動駕駛）。《山城五三七中學：下課五秒搶麻辣牛肉麵》、《屋脊漫遊》與《TAPE_DECK — 互動卡帶放映室》均更新 summary、searchKeywords、searchText、updatedAt。《山城五三七中學》補記 v3 的自動衝刺、彎道輔助、雙指觸控、手把與六大關卡，索引 updatedAt 記為 12 月 26 日 19:00，來源提交在 12 月 27 日。《屋脊漫遊》新增無限延伸版說明（12 個主題、650 格街區，同時保留 12 格），updatedAt 為 01:46:32。放映室補上第 19 卷互動卡帶《屋脊漫遊》及第 48 卷影音卡帶〈空屋裡的早班公車〉，兩類各增 1 卷，updatedAt 為 02:01:16。SONICAST《我的上司是喪屍》另更新 title，與 summary、searchKeywords、searchText、updatedAt 一同反映已上映集數由 3 增至 4，全劇仍為 8 集，updatedAt 為 01:01:25。索引版本為 2026.12.27，generatedAt 為 2026-12-27T08:38:29+08:00。檔案 2,825,524→2,836,881 bytes（+11,357），47,360→47,603 行（+243）。",
           "url": "https://github.com/537SONIC/537sonic.cc/commit/40aa9afdec02fa63d6b9293994983161d06046e3"
+        },
+        {
+          "path": "share/blog/blog-index.json",
+          "old_sha": "151441d043a501c543a64a5ae58467e15028545f",
+          "new_sha": "b5f5303f974962ac8b6d8fbc74e972a12ee87b3b",
+          "summary": "以 slug 逐筆核對完整文章索引，427→428 筆，新增 1、移除 0、既有項目修改 0。新增〈多媒體創作黃金年代的開頭：從一則 AI 遊戲平台邀約，看流程管理、造局者價值與 Flash 年代的啟示〉，索引日期 2026-12-27，內容從平台邀約談素材與流程管理、作品被發現的成本、Flash 小遊戲市集的經驗。檔案 450,087→451,562 bytes（+1,475），9,227→9,262 行（+35）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/ac1c544ed56a5b2f809a28844c149b85e4a4706e"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-28T06:32:01+08:00",
+      "title": "《空氣投籃》多了 14 種投擲物，《屋脊漫遊》更新到第二版",
+      "summary": "作品索引維持 502 件，更新 2 件。《空氣投籃》v4 從 96 種投擲物增至 110 種，另新增 12 種容器。《屋脊漫遊》無限延伸版第 2 版補記 17 項程式檢查、貓腳與影子修正，以及積水和動態光線。 索引增加 417 bytes、10 行。這回連火龍果也能拿來投，屋頂上的小貓則有了新的落腳細節。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/b526628c1c913985e07f12545bcd78802b1f986e",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "dc0b23f55b1cecf2a0f2f4f026d2afacdff39140",
+          "new_sha": "257992a84792c303f9153ba34b89e3d94d0b2d9d",
+          "summary": "以 id 核對兩版完整索引，502→502 件，新增 0、移除 0、修改 2。兩項均更新 summary、searchKeywords、searchText、updatedAt。《空氣投籃》摘要更新為 v4，場景仍有 12 個，投擲物 96→110 種，另增 12 種容器。搜尋新增 v4、火龍果、魔術方塊、甜甜圈與容器等詞，updatedAt 改為 02:02:00。《屋脊漫遊》摘要補記無限延伸版第 2 版用 17 項程式檢查街區與人物，修正貓腳、手持物及影子，加入積水、動態光線和樂器配樂，附修改前後對照圖。搜尋新增積水倒影、動態光線等詞，updatedAt 改為 06:11:18。索引版本 2026.12.27→2026.12.28，generatedAt 為 2026-12-28T06:11:18+08:00。檔案 2,836,881→2,837,298 bytes（+417），47,603→47,613 行（+10）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/b526628c1c913985e07f12545bcd78802b1f986e"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-27",
+    "captured_at": "2026-12-28",
     "homepage": {
       "path": "index.html",
       "blob_sha": "a8d97f94637b91467070138488ab8120e3a23814",
@@ -1723,10 +1745,10 @@
     },
     "blog_index": {
       "path": "share/blog/blog-index.json",
-      "blob_sha": "151441d043a501c543a64a5ae58467e15028545f",
-      "bytes": 450087,
-      "lines": 9227,
-      "entries": 427
+      "blob_sha": "b5f5303f974962ac8b6d8fbc74e972a12ee87b3b",
+      "bytes": 451562,
+      "lines": 9262,
+      "entries": 428
     },
     "works_taxonomy": {
       "path": "works/taxonomy.json",
@@ -1739,9 +1761,9 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "dc0b23f55b1cecf2a0f2f4f026d2afacdff39140",
-      "bytes": 2836881,
-      "lines": 47603,
+      "blob_sha": "257992a84792c303f9153ba34b89e3d94d0b2d9d",
+      "bytes": 2837298,
+      "lines": 47613,
       "item_count": 502
     },
     "ga4": {
