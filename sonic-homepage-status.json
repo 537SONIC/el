@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-29",
-    "commit": "d5d48684949a88f8fb9351e926b775df84576d82",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/d5d48684949a88f8fb9351e926b775df84576d82",
-    "message": "Merge pull request #160 from 537SONIC/feat/tra-papercraft-railway-v3-20261229",
-    "summary_zh": "文章索引由 428 篇增至 429 篇，新增〈白袍狂人、算力神殿與我們的下一代〉。作品索引維持 504 件，《臺灣紙雕鐵道》補上 V3，改為 V1、V2、V3 三版對照。3D 校園校外場景依視角分區載入，並調整行人手臂比例與步態。校園元件新增 1 個、修改 8 個檔案。"
+    "date": "2026-12-30",
+    "commit": "85a98c210196eb2efce2a8caee27cbed00941bfe",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/85a98c210196eb2efce2a8caee27cbed00941bfe",
+    "message": "《屋脊漫遊》無限延伸版第 5 版：537 PLAY 第 55 卷、放映室第 19 卷與說明頁 (#177)",
+    "summary_zh": "作品索引由 505 件增至 506 件，新增美律實業滔濤會的 23 頁動態簡報。另有 1 件更新，《屋脊漫遊》無限延伸版第 5 版補記 4 支模型檢查程式，修正名牌掛帶、行李箱手把、足球花紋與摸貓時的手部造型。索引增加 5,387 bytes、108 行。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -58,9 +58,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/engine/asset-people.js",
-      "blob_sha": "5ea409ea36705b04793f3d5b4a8921db1a82aae0",
-      "bytes": 9780,
-      "lines": 183
+      "blob_sha": "198d4a2ec3da8614fa9abe544ff5a6e6aee74280",
+      "bytes": 10393,
+      "lines": 194
     },
     {
       "path": "components/sonic-voxel-campus-hero/engine/campus-collision.js",
@@ -76,9 +76,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/engine/campus-life.js",
-      "blob_sha": "36acbc7c7d3fd7750b991db4b54ceec62ce1179f",
-      "bytes": 27678,
-      "lines": 548
+      "blob_sha": "9a4c19ac6519be867665792e37f54d6df20551ce",
+      "bytes": 27789,
+      "lines": 549
     },
     {
       "path": "components/sonic-voxel-campus-hero/engine/campus-map.js",
@@ -88,9 +88,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/engine/clouds.js",
-      "blob_sha": "201bfd9c03ddeb1607f8fac2f5d24f5183e06e4c",
-      "bytes": 9231,
-      "lines": 198
+      "blob_sha": "32bf15e9dcf190db57210342c9b14bb8e18f2500",
+      "bytes": 9560,
+      "lines": 203
     },
     {
       "path": "components/sonic-voxel-campus-hero/engine/life-people.js",
@@ -160,9 +160,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/hero-scene.js",
-      "blob_sha": "8cca5c88670180bf1070bbb2c47dcab01a31c8a9",
-      "bytes": 45315,
-      "lines": 1040
+      "blob_sha": "00f6d82cf34aa7be940cf0cdded288c0ad245e0c",
+      "bytes": 46609,
+      "lines": 1055
     },
     {
       "path": "components/sonic-voxel-campus-hero/home-integration.css",
@@ -184,9 +184,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/index.html",
-      "blob_sha": "0eb1cbc482461390cf1016f61d51ab8536de9e62",
-      "bytes": 10213,
-      "lines": 144
+      "blob_sha": "3e6ad3b9e69108c285a84e998202dcb912b417d7",
+      "bytes": 10920,
+      "lines": 153
     },
     {
       "path": "components/sonic-voxel-campus-hero/models/building1.js",
@@ -279,6 +279,36 @@
       "lines": 208
     },
     {
+      "path": "components/sonic-voxel-campus-hero/v9/atmosphere.js",
+      "blob_sha": "02a2a530de108c74378df8c523c2b6cf115dab9a",
+      "bytes": 17627,
+      "lines": 331
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/b16-model.js",
+      "blob_sha": "3f0f5786e551a9ee75be51af68950d2af153b26e",
+      "bytes": 18693,
+      "lines": 297
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/b16-site.js",
+      "blob_sha": "d8f8ae6b4f5bfdada1638c06c9bb23fbb6a252da",
+      "bytes": 2258,
+      "lines": 48
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/camera-surface.js",
+      "blob_sha": "b6c9795ae9aa20ab16ced8363b093044a1f604ae",
+      "bytes": 2705,
+      "lines": 66
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/camera-terrain.js",
+      "blob_sha": "cbecf517cf994748988eb285b93e0828f7d29d9b",
+      "bytes": 129817,
+      "lines": 277
+    },
+    {
       "path": "components/sonic-voxel-campus-hero/v9/campus-lamps.js",
       "blob_sha": "923ef9e34cf600287e557ee7c9b86d357d3c41bc",
       "bytes": 3143,
@@ -292,9 +322,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/campus.js",
-      "blob_sha": "d285a3b6598342b4fa2c16272cd6d014ab6dca09",
-      "bytes": 12318,
-      "lines": 277
+      "blob_sha": "df179410230009e5cc258bfa13d2bc217705a5e7",
+      "bytes": 15322,
+      "lines": 321
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/clearance.js",
@@ -309,28 +339,34 @@
       "lines": 196
     },
     {
+      "path": "components/sonic-voxel-campus-hero/v9/drift.js",
+      "blob_sha": "418bf0f6193a60aa320450ebcf0f3a4804774589",
+      "bytes": 16813,
+      "lines": 273
+    },
+    {
       "path": "components/sonic-voxel-campus-hero/v9/edges.js",
-      "blob_sha": "665251990b37c97036564a30502ad9eb93341af0",
-      "bytes": 2711,
-      "lines": 57
+      "blob_sha": "e4740b45157921a1ac95a5d0c080c162b74d77f1",
+      "bytes": 3798,
+      "lines": 71
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/explore.css",
-      "blob_sha": "6b3d7fa286be22c5ad065441792aa354a71de08c",
-      "bytes": 5862,
-      "lines": 84
+      "blob_sha": "c006f37247e6d93458cbe7539a7ec81fca06d26e",
+      "bytes": 6190,
+      "lines": 87
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/explore.js",
-      "blob_sha": "fe101674431f8048508f4ca0de573b2ffa722e7d",
-      "bytes": 13936,
-      "lines": 227
+      "blob_sha": "b464354282c2f1d01a1e34c2892c8cea8a6b74c1",
+      "bytes": 15714,
+      "lines": 245
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/geo.js",
-      "blob_sha": "42bc8b4ff1bb70a6379a5c35c3928a6e971a4a3c",
-      "bytes": 183466,
-      "lines": 61
+      "blob_sha": "e4b20b66c5367ec87408e8aae4031f6b3174379c",
+      "bytes": 183538,
+      "lines": 63
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/horizon-baseline.js",
@@ -381,6 +417,18 @@
       "lines": 86
     },
     {
+      "path": "components/sonic-voxel-campus-hero/v9/nature-canopy.js",
+      "blob_sha": "7d4794b858dee917353242bef802987507164b97",
+      "bytes": 16837,
+      "lines": 335
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/nature-grass.js",
+      "blob_sha": "08e10df086b64b935d7f85f791871d9d63865eb6",
+      "bytes": 15692,
+      "lines": 293
+    },
+    {
       "path": "components/sonic-voxel-campus-hero/v9/night-lights.js",
       "blob_sha": "39a21507a75dbc65492e633f9fbb46cac80803fd",
       "bytes": 11899,
@@ -388,9 +436,15 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/pond-reflection.js",
-      "blob_sha": "e89e5efa5c7c5dc3de37a08ec7b64bbb10525418",
-      "bytes": 6054,
+      "blob_sha": "4fb3693ff55c117ab0eea6e1444a8e514375dd22",
+      "bytes": 6144,
       "lines": 94
+    },
+    {
+      "path": "components/sonic-voxel-campus-hero/v9/presentation.js",
+      "blob_sha": "864fbfeee66a0176716896bc80464dbaf47a0420",
+      "bytes": 8446,
+      "lines": 136
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/repair.js",
@@ -412,9 +466,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/rounded-landscape.js",
-      "blob_sha": "632ccdd3406ef0fc06cf961a6c25227b7b588b57",
-      "bytes": 11797,
-      "lines": 222
+      "blob_sha": "74cd09b090bb3125adea38ee9e982f1053073550",
+      "bytes": 11858,
+      "lines": 223
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/scout-horizon.js",
@@ -430,9 +484,9 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/source-attribution.html",
-      "blob_sha": "839e3f004d65b992d6c35c824fc39cba515ac900",
-      "bytes": 1582,
-      "lines": 8
+      "blob_sha": "a9756fc9fc15665aefed11f157d06fb399bb0d3a",
+      "bytes": 2165,
+      "lines": 11
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/spatial.js",
@@ -442,14 +496,14 @@
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/static-pass.js",
-      "blob_sha": "8b6451e08c51e8182c913363ad056229117de0d5",
-      "bytes": 4817,
+      "blob_sha": "0c5e05c88b91d29749039c8ec9b8c5e9d664891f",
+      "bytes": 4929,
       "lines": 91
     },
     {
       "path": "components/sonic-voxel-campus-hero/v9/street-light-field.js",
-      "blob_sha": "63c7f757cdef7c0e77655ee0b63dde8043359505",
-      "bytes": 10432,
+      "blob_sha": "db5901ecb6c1304f71e35fa7a7b5e456abc6b246",
+      "bytes": 10538,
       "lines": 222
     },
     {
@@ -490,8 +544,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "f6f73ba92e5174558568a6964921ce8d8b6411e8",
-      "bytes": 59171,
+      "blob_sha": "834bb3413fc6c2eb9629955d9ef1369af54d62b8",
+      "bytes": 59178,
       "lines": 778
     },
     {
@@ -508,10 +562,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "ab5e4ec9235451f67ee29501ca7195a55fd16602",
-      "bytes": 2846346,
-      "lines": 47828,
-      "item_count": 504
+      "blob_sha": "c1d833462e4535b2df27828a19c3a77476dcb9c4",
+      "bytes": 2858281,
+      "lines": 48062,
+      "item_count": 506
     }
   ],
   "history": [
@@ -2110,17 +2164,31 @@
       ]
     },
     {
-      "checked_at": "2026-12-29T09:22:01+08:00",
-      "title": "校外街廓分區載入，紙雕鐵道補上 V3",
-      "summary": "文章索引由 428 篇增至 429 篇，新增〈白袍狂人、算力神殿與我們的下一代〉。作品索引維持 504 件，《臺灣紙雕鐵道》補上 V3，改為 V1、V2、V3 三版對照。3D 校園校外場景依視角分區載入，並調整行人手臂比例與步態。校園元件新增 1 個、修改 8 個檔案。火車往遠處走，校外街廓也跟著鏡頭一段段出現。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/d5d48684949a88f8fb9351e926b775df84576d82",
+      "checked_at": "2026-12-29T22:57:00+08:00",
+      "title": "校園加上 B16 預覽，逢甲工作坊講義入列",
+      "summary": "作品索引由 504 件增至 505 件，新增逢甲外語與國文教學工作坊互動講義 v11，另有 4 件更新。《臺灣紙雕鐵道》補上 V3，《橘勢不妙》更新至 v10.1，《屋脊漫遊》補入第 3、4 版，537 PLAY／537 TV 的索引仍列 26 款遊戲，版本由 37 增至 41 個。文章索引由 428 篇增至 429 篇，新增〈白袍狂人、算力神殿與我們的下一代〉。3D 校園依視角分區載入校外街廓，加入積雲、落葉花瓣與波紋轉場，也提供 B16 半導體及環科中心大樓的施工與完工示意切換。校園元件新增 10 個、修改 17 個檔案。走過五館，現在可以停下來看看對面的工地，也能先看一眼規格裡的完工模樣。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/2f87121562b2a0517ef071b99f7ee2eebb72632b",
       "changes": [
         {
           "path": "components/sonic-voxel-campus-hero/engine/asset-people.js",
           "old_sha": "1826f4786a6778fc535109c4574d87d6a382a274",
-          "new_sha": "5ea409ea36705b04793f3d5b4a8921db1a82aae0",
-          "summary": "調整行人手臂長度與步態擺動，移除其中一款行人造型上多餘的手持裝備網格。 5,636→9,780 bytes、104→183 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/59e91d9a47ab8fdc51825571142c114c6854cb15"
+          "new_sha": "198d4a2ec3da8614fa9abe544ff5a6e6aee74280",
+          "summary": "校正行人手臂比例及步態，移除一款造型多餘的手持裝備，並將角色骨架複製與造型快取整理成共用介面。 5,636→10,393 bytes、104→194 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/341056c74a4306477b3261ab1f80e6fa12908e69"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/campus-life.js",
+          "old_sha": "36acbc7c7d3fd7750b991db4b54ceec62ce1179f",
+          "new_sha": "9a4c19ac6519be867665792e37f54d6df20551ce",
+          "summary": "把學生、路人、跑者和家庭的小型角色高度調整為約 2 公尺的設計基準。 27,678→27,789 bytes、548→549 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/341056c74a4306477b3261ab1f80e6fa12908e69"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/engine/clouds.js",
+          "old_sha": "201bfd9c03ddeb1607f8fac2f5d24f5183e06e4c",
+          "new_sha": "32bf15e9dcf190db57210342c9b14bb8e18f2500",
+          "summary": "在校園與鄰近街道上空加入 5 朵近景積雲。 9,231→9,560 bytes、198→203 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/96f21d5e3d315075d0bc936443706233bd563f70"
         },
         {
           "path": "components/sonic-voxel-campus-hero/engine/navigation-ground.js",
@@ -2130,18 +2198,95 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/0c58ea908afdf85dfec9186f667a6cdf4d1a51a4"
         },
         {
+          "path": "components/sonic-voxel-campus-hero/hero-scene.js",
+          "old_sha": "8cca5c88670180bf1070bbb2c47dcab01a31c8a9",
+          "new_sha": "00f6d82cf34aa7be940cf0cdded288c0ad245e0c",
+          "summary": "接入自然草地、空氣透視、落葉花瓣與波紋轉場，讓照明跟隨時段及天氣。 45,315→46,609 bytes、1,040→1,055 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/96f21d5e3d315075d0bc936443706233bd563f70"
+        },
+        {
           "path": "components/sonic-voxel-campus-hero/index.html",
           "old_sha": "d4cf9cde88b6c78e352431a10b8affa599291dda",
-          "new_sha": "0eb1cbc482461390cf1016f61d51ab8536de9e62",
-          "summary": "更新人物比例版的場景與預載參數。 10,439→10,213 bytes、143→144 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/59e91d9a47ab8fdc51825571142c114c6854cb15"
+          "new_sha": "3e6ad3b9e69108c285a84e998202dcb912b417d7",
+          "summary": "更新人物、場景與預載版本，以及 B16、鏡頭和活動等相關模組的載入對應。 10,439→10,920 bytes、143→153 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/982637d2177813e3eb412c32e11c511703a7442a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/atmosphere.js",
+          "old_sha": null,
+          "new_sha": "02a2a530de108c74378df8c523c2b6cf115dab9a",
+          "summary": "加入依景深變化的空氣透視與投影到場景座標的雲影。 17,627 bytes、331 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/96f21d5e3d315075d0bc936443706233bd563f70"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/b16-model.js",
+          "old_sha": null,
+          "new_sha": "3f0f5786e551a9ee75be51af68950d2af153b26e",
+          "summary": "新增 B16 半導體及環科中心大樓模型，依規格呈現外殼、窗玻璃開口及照明。 18,693 bytes、297 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/b16-site.js",
+          "old_sha": null,
+          "new_sha": "d8f8ae6b4f5bfdada1638c06c9bb23fbb6a252da",
+          "summary": "記錄 B16 工地座標與朝向，提供座標轉換及施工、完工兩階段。 2,258 bytes、48 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/camera-surface.js",
+          "old_sha": null,
+          "new_sha": "b6c9795ae9aa20ab16ced8363b093044a1f604ae",
+          "summary": "用校內、校外高度格網檢查鏡頭與地表間距，供近地視角使用。 2,705 bytes、66 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/camera-terrain.js",
+          "old_sha": null,
+          "new_sha": "cbecf517cf994748988eb285b93e0828f7d29d9b",
+          "summary": "由既有地形網格產生校內與校外鏡頭高度格網，校內步距 5 公尺、校外 20 公尺。 129,817 bytes、277 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
         },
         {
           "path": "components/sonic-voxel-campus-hero/v9/campus.js",
           "old_sha": "4a81070892ddbc2ee0fcebe67ab5fdd0a9218782",
-          "new_sha": "d285a3b6598342b4fa2c16272cd6d014ab6dca09",
-          "summary": "加入依鏡頭與焦點更新校外分區的呼叫入口。 12,257→12,318 bytes、277→277 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/0c58ea908afdf85dfec9186f667a6cdf4d1a51a4"
+          "new_sha": "df179410230009e5cc258bfa13d2bc217705a5e7",
+          "summary": "依鏡頭更新校外分區，並接入樹冠處理與 B16 施工、完工模型切換。 12,257→15,322 bytes、277→321 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/drift.js",
+          "old_sha": null,
+          "new_sha": "418bf0f6193a60aa320450ebcf0f3a4804774589",
+          "summary": "從校園樹冠位置產生落葉與花瓣，依效能模式調整顯示量。 16,813 bytes、273 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/96f21d5e3d315075d0bc936443706233bd563f70"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/edges.js",
+          "old_sha": "665251990b37c97036564a30502ad9eb93341af0",
+          "new_sha": "e4740b45157921a1ac95a5d0c080c162b74d77f1",
+          "summary": "在既有畫面合成加入空氣透視與波紋顯影。 2,711→3,798 bytes、57→71 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/96f21d5e3d315075d0bc936443706233bd563f70"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/explore.css",
+          "old_sha": "6b3d7fa286be22c5ad065441792aa354a71de08c",
+          "new_sha": "c006f37247e6d93458cbe7539a7ec81fca06d26e",
+          "summary": "加入 B16 階段切換控制的樣式。 5,862→6,190 bytes、84→87 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/explore.js",
+          "old_sha": "fe101674431f8048508f4ca0de573b2ffa722e7d",
+          "new_sha": "b464354282c2f1d01a1e34c2892c8cea8a6b74c1",
+          "summary": "加入 B16 的導覽機位、施工與完工切換按鈕，並接入鏡頭地表檢查。 13,936→15,714 bytes、227→245 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/geo.js",
+          "old_sha": "42bc8b4ff1bb70a6379a5c35c3928a6e971a4a3c",
+          "new_sha": "e4b20b66c5367ec87408e8aae4031f6b3174379c",
+          "summary": "將 B16 大樓加入校園建物資料。 183,466→183,538 bytes、61→63 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
         },
         {
           "path": "components/sonic-voxel-campus-hero/v9/horizon.js",
@@ -2151,11 +2296,39 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/0c58ea908afdf85dfec9186f667a6cdf4d1a51a4"
         },
         {
+          "path": "components/sonic-voxel-campus-hero/v9/nature-canopy.js",
+          "old_sha": null,
+          "new_sha": "7d4794b858dee917353242bef802987507164b97",
+          "summary": "加入樹冠光影與地面遮罩，並避開 B16 工地範圍。 16,837 bytes、335 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/nature-grass.js",
+          "old_sha": null,
+          "new_sha": "08e10df086b64b935d7f85f791871d9d63865eb6",
+          "summary": "加入依鏡頭範圍繪製的草地，排除水面、步道、運動場及 B16 基地等區域。 15,692 bytes、293 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
           "path": "components/sonic-voxel-campus-hero/v9/pond-reflection.js",
           "old_sha": "e38a93159a8b125b42cbf5186043c6b44dc7efe5",
-          "new_sha": "e89e5efa5c7c5dc3de37a08ec7b64bbb10525418",
-          "summary": "將校外場景修訂納入倒影快取判斷。 6,002→6,054 bytes、94→94 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/0c58ea908afdf85dfec9186f667a6cdf4d1a51a4"
+          "new_sha": "4fb3693ff55c117ab0eea6e1444a8e514375dd22",
+          "summary": "將校外分區、自然景觀與 B16 更新納入池水倒影的重新繪製判斷。 6,002→6,144 bytes、94→94 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/presentation.js",
+          "old_sha": null,
+          "new_sha": "864fbfeee66a0176716896bc80464dbaf47a0420",
+          "summary": "加入從灰色模型展開的波紋顯影，以及場景、季節與 B16 狀態的讀取。 8,446 bytes、136 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
+          "path": "components/sonic-voxel-campus-hero/v9/rounded-landscape.js",
+          "old_sha": "632ccdd3406ef0fc06cf961a6c25227b7b588b57",
+          "new_sha": "74cd09b090bb3125adea38ee9e982f1053073550",
+          "summary": "調整花台等景物圓角處理。 11,797→11,858 bytes、222→223 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/96f21d5e3d315075d0bc936443706233bd563f70"
         },
         {
           "path": "components/sonic-voxel-campus-hero/v9/scout-tiles.js",
@@ -2165,25 +2338,32 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/0c58ea908afdf85dfec9186f667a6cdf4d1a51a4"
         },
         {
+          "path": "components/sonic-voxel-campus-hero/v9/source-attribution.html",
+          "old_sha": "839e3f004d65b992d6c35c824fc39cba515ac900",
+          "new_sha": "a9756fc9fc15665aefed11f157d06fb399bb0d3a",
+          "summary": "補上自然景觀技術參考與授權，以及 B16 定位依據和兩階段皆為規格示意的說明。 1,582→2,165 bytes、8→11 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
+        },
+        {
           "path": "components/sonic-voxel-campus-hero/v9/static-pass.js",
           "old_sha": "9133299af66174765656510385837afb34f48025",
-          "new_sha": "8b6451e08c51e8182c913363ad056229117de0d5",
-          "summary": "按鏡頭與控制焦點更新校外分區，並將分區修訂納入渲染快取判斷。 4,673→4,817 bytes、90→91 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/0c58ea908afdf85dfec9186f667a6cdf4d1a51a4"
+          "new_sha": "0c5e05c88b91d29749039c8ec9b8c5e9d664891f",
+          "summary": "依鏡頭更新校外分區，並接入空氣透視、波紋顯影與新場景狀態的快取判斷。 4,673→4,929 bytes、90→91 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
         },
         {
           "path": "components/sonic-voxel-campus-hero/v9/street-light-field.js",
           "old_sha": "976d6fb3f9adee93eb4c973638871cb3563eb90a",
-          "new_sha": "63c7f757cdef7c0e77655ee0b63dde8043359505",
-          "summary": "校外區塊修訂時重新檢查材質與燈光配置。 10,312→10,432 bytes、220→222 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/0c58ea908afdf85dfec9186f667a6cdf4d1a51a4"
+          "new_sha": "db5901ecb6c1304f71e35fa7a7b5e456abc6b246",
+          "summary": "依校外分區或自然景觀修訂重新查找材質，讓燈光配置跟上新載入的景物。 10,312→10,538 bytes、220→222 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/96f21d5e3d315075d0bc936443706233bd563f70"
         },
         {
           "path": "index.html",
           "old_sha": "23e2c32469dfade0e428fce3e6cb6625babbe46c",
-          "new_sha": "f6f73ba92e5174558568a6964921ce8d8b6411e8",
-          "summary": "首頁更新嵌入 3D 校園的人物比例版參數。 區塊維持 6 個、連結維持 32 個。59,176→59,171 bytes、778→778 行。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/59e91d9a47ab8fdc51825571142c114c6854cb15"
+          "new_sha": "834bb3413fc6c2eb9629955d9ef1369af54d62b8",
+          "summary": "首頁嵌入的 3D 校園改用 B16 與地表鏡頭修訂版。區塊維持 6 個、連結維持 32 個。59,176→59,178 bytes、778→778 行。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/71b942aab1336808211799f85a8829eb7b2b697a"
         },
         {
           "path": "share/blog/blog-index.json",
@@ -2195,19 +2375,34 @@
         {
           "path": "works/works-index.json",
           "old_sha": "e9abf5c1494b995e617fe143efa895623cbe8028",
-          "new_sha": "ab5e4ec9235451f67ee29501ca7195a55fd16602",
-          "summary": "日初與目前完整索引逐筆核對。504→504 件，新增 0、移除 0、修改 1。《臺灣紙雕鐵道》更新 title、summary、searchKeywords、searchText、updatedAt，題名從 V2 版本比較改為 V3／V2 跨版本比較。摘要補上 V3 的三層摺紙遠山、薄霧、崖瀑飛鳥與沿線草木，原有的 V2 和 V1 一同保留對照，提供中文、英文、日文。updatedAt 為 09:00:00。索引版本 2026.12.28→2026.12.29，generatedAt 為 2026-12-29T09:06:42+08:00。檔案 2,846,240→2,846,346 bytes（+106），47,823→47,828 行（+5）。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/d5d48684949a88f8fb9351e926b775df84576d82"
+          "new_sha": "9db1320d0884e336068435abd7bacae32258c9f1",
+          "summary": "以 id 逐筆比對臺北日期首末的完整索引。504→505 件，新增 1、移除 0、更新 4。新增〈像造飛機一樣，造出自己的教學系統｜逢甲大學外語與國文教學工作坊〉12/30 互動數位講義 v11，摘要列出 30 則長對話壓縮、36 檔雙軌課程資料與即時白板入口。《橘勢不妙》、《屋脊漫遊》與「537 PLAY × 537 TV｜SONIC 遊戲室」均更新 summary、searchKeywords、searchText、updatedAt。《橘勢不妙》v10.1 補記手繪天空與草地、從大橘腳下開始的時段上色，並保留 v10.0.3 舊版入口。《屋脊漫遊》第 3 版加入積雲、草與鳥群，第 4 版加入旅途相簿、雨和彩虹。遊戲室維持 26 款遊戲，版本 37→41 個。《臺灣紙雕鐵道》另更新 title，從 V2 改為 V3／V2 跨版本比較，摘要補上 V3 摺紙遠山、薄霧與沿線草木，保留 V1、V2，提供中、英、日三語。索引版本 2026.12.28→2026.12.29，generatedAt 為 2026-12-29T22:46:30+08:00。檔案 2,846,240→2,852,894 bytes（+6,654），47,823→47,954 行（+131）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/2f87121562b2a0517ef071b99f7ee2eebb72632b"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-30T07:36:53+08:00",
+      "title": "美律滔濤會簡報入列，《屋脊漫遊》補上第五版",
+      "summary": "作品索引由 505 件增至 506 件，新增美律實業滔濤會的 23 頁動態簡報。另有 1 件更新，《屋脊漫遊》無限延伸版第 5 版補記 4 支模型檢查程式，修正名牌掛帶、行李箱手把、足球花紋與摸貓時的手部造型。索引增加 5,387 bytes、108 行。走到第五版，連摸貓的手也有了自己的修訂紀錄。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/85a98c210196eb2efce2a8caee27cbed00941bfe",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "9db1320d0884e336068435abd7bacae32258c9f1",
+          "new_sha": "c1d833462e4535b2df27828a19c3a77476dcb9c4",
+          "summary": "以 id 比對日初與目前完整索引。505→506 件，新增 1、移除 0、更新 1。新增〈AI 時代的企業策略定位與決策者思維｜美律實業滔濤會（23 頁動態簡報）〉，索引摘要提到主管與同仁的動手做素養、框架與治理。《屋脊漫遊》更新 summary、searchKeywords、searchText、updatedAt，補上無限延伸版第 5 版以 4 支程式檢查模型，修正名牌掛帶、行李箱手把、足球花紋及摸貓的手，updatedAt 為 06:57:07。索引版本 2026.12.29→2026.12.30，generatedAt 為 2026-12-30T06:57:07+08:00。檔案 2,852,894→2,858,281 bytes（+5,387），47,954→48,062 行（+108）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/85a98c210196eb2efce2a8caee27cbed00941bfe"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-29",
+    "captured_at": "2026-12-30",
     "homepage": {
       "path": "index.html",
-      "blob_sha": "f6f73ba92e5174558568a6964921ce8d8b6411e8",
-      "bytes": 59171,
+      "blob_sha": "834bb3413fc6c2eb9629955d9ef1369af54d62b8",
+      "bytes": 59178,
       "lines": 778,
       "sections": 6,
       "links": 32
@@ -2230,10 +2425,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "ab5e4ec9235451f67ee29501ca7195a55fd16602",
-      "bytes": 2846346,
-      "lines": 47828,
-      "item_count": 504
+      "blob_sha": "c1d833462e4535b2df27828a19c3a77476dcb9c4",
+      "bytes": 2858281,
+      "lines": 48062,
+      "item_count": 506
     },
     "ga4": {
       "property_name": "537sonic.cc",
