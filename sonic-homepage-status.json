@@ -6,10 +6,10 @@
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
     "date": "2026-12-30",
-    "commit": "85a98c210196eb2efce2a8caee27cbed00941bfe",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/85a98c210196eb2efce2a8caee27cbed00941bfe",
-    "message": "《屋脊漫遊》無限延伸版第 5 版：537 PLAY 第 55 卷、放映室第 19 卷與說明頁 (#177)",
-    "summary_zh": "作品索引由 505 件增至 506 件，新增美律實業滔濤會的 23 頁動態簡報。另有 1 件更新，《屋脊漫遊》無限延伸版第 5 版補記 4 支模型檢查程式，修正名牌掛帶、行李箱手把、足球花紋與摸貓時的手部造型。索引增加 5,387 bytes、108 行。"
+    "commit": "f914e64eece7f3104101472b0325b6e62fa1803e",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/f914e64eece7f3104101472b0325b6e62fa1803e",
+    "message": "《十一點前睡》十四個晚上：介紹頁第 3 版，537 PLAY、放映室與 Works 一起更新 (#179)",
+    "summary_zh": "《十一點前睡》更新標題、摘要與搜尋資料，內容改列兩週、十四個晚上，可任選一天開始。作品索引維持 506 件，較上次快照增加 669 bytes、12 行。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -562,9 +562,9 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "c1d833462e4535b2df27828a19c3a77476dcb9c4",
-      "bytes": 2858281,
-      "lines": 48062,
+      "blob_sha": "b2394e9f048bf670f7c337e73dc8f5ab1172f3c9",
+      "bytes": 2858950,
+      "lines": 48074,
       "item_count": 506
     }
   ],
@@ -2382,23 +2382,23 @@
       ]
     },
     {
-      "checked_at": "2026-12-30T07:36:53+08:00",
-      "title": "美律滔濤會簡報入列，《屋脊漫遊》補上第五版",
-      "summary": "作品索引由 505 件增至 506 件，新增美律實業滔濤會的 23 頁動態簡報。另有 1 件更新，《屋脊漫遊》無限延伸版第 5 版補記 4 支模型檢查程式，修正名牌掛帶、行李箱手把、足球花紋與摸貓時的手部造型。索引增加 5,387 bytes、108 行。走到第五版，連摸貓的手也有了自己的修訂紀錄。",
-      "url": "https://github.com/537SONIC/537sonic.cc/commit/85a98c210196eb2efce2a8caee27cbed00941bfe",
+      "checked_at": "2026-12-30T12:53:45+08:00",
+      "title": "《十一點前睡》寫進十四個晚上，美律滔濤會簡報入列",
+      "summary": "作品索引由 505 件增至 506 件，新增美律實業滔濤會的 23 頁動態簡報，另有 2 件既有作品更新。《屋脊漫遊》補上無限延伸版第 5 版，以 4 支程式檢查模型，修正名牌掛帶、行李箱手把、足球花紋與摸貓的手。《十一點前睡》的標題與摘要改為兩週、十四個晚上，每晚遇到的主要麻煩不同，也可以任選一天開始。全天索引增加 6,056 bytes、120 行。想從哪一天開始倒是可以選，水壺和找不到的襪子還是得有人處理。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/f914e64eece7f3104101472b0325b6e62fa1803e",
       "changes": [
         {
           "path": "works/works-index.json",
           "old_sha": "9db1320d0884e336068435abd7bacae32258c9f1",
-          "new_sha": "c1d833462e4535b2df27828a19c3a77476dcb9c4",
-          "summary": "以 id 比對日初與目前完整索引。505→506 件，新增 1、移除 0、更新 1。新增〈AI 時代的企業策略定位與決策者思維｜美律實業滔濤會（23 頁動態簡報）〉，索引摘要提到主管與同仁的動手做素養、框架與治理。《屋脊漫遊》更新 summary、searchKeywords、searchText、updatedAt，補上無限延伸版第 5 版以 4 支程式檢查模型，修正名牌掛帶、行李箱手把、足球花紋及摸貓的手，updatedAt 為 06:57:07。索引版本 2026.12.29→2026.12.30，generatedAt 為 2026-12-30T06:57:07+08:00。檔案 2,852,894→2,858,281 bytes（+5,387），47,954→48,062 行（+108）。",
-          "url": "https://github.com/537SONIC/537sonic.cc/commit/85a98c210196eb2efce2a8caee27cbed00941bfe"
+          "new_sha": "b2394e9f048bf670f7c337e73dc8f5ab1172f3c9",
+          "summary": "逐筆核對臺北時間 12 月 30 日首末的完整索引。作品 505→506 件，新增 1 件、移除 0 件、更新 2 件。新增〈AI 時代的企業策略定位與決策者思維｜美律實業滔濤會（23 頁動態簡報）〉。《屋脊漫遊》更新 summary、searchKeywords、searchText、updatedAt，補記無限延伸版第 5 版用 4 支程式檢查模型，修正名牌掛帶、行李箱手把、足球花紋與摸貓的手，updatedAt 為 06:57:07。《十一點前睡》更新 title、summary、searchKeywords、searchText、updatedAt。標題改為〈《十一點前睡》｜換你來當媽媽的 3D 手繪遊戲，十四個晚上〉，摘要補記兩週共十四個晚上，以及可任選一天開始。搜尋新增「家務分工」「十四個晚上」「觀察日記」等詞，updatedAt 為 12:40:22。索引版本由 2026.12.29 改為 2026.12.30，generatedAt 為 2026-12-30T12:40:22+08:00。全天檔案由 2,852,894 增至 2,858,950 bytes（+6,056），由 47,954 增至 48,074 行（+120）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/f914e64eece7f3104101472b0325b6e62fa1803e"
         }
       ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-30",
+    "captured_at": "2026-12-31",
     "homepage": {
       "path": "index.html",
       "blob_sha": "834bb3413fc6c2eb9629955d9ef1369af54d62b8",
@@ -2425,9 +2425,9 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "c1d833462e4535b2df27828a19c3a77476dcb9c4",
-      "bytes": 2858281,
-      "lines": 48062,
+      "blob_sha": "b2394e9f048bf670f7c337e73dc8f5ab1172f3c9",
+      "bytes": 2858950,
+      "lines": 48074,
       "item_count": 506
     },
     "ga4": {
