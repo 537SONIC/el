@@ -5,11 +5,11 @@
   "github_pages_fallback": "https://537sonic.github.io/SONIC/",
   "archive_url": "archive/index-original-20261023.html",
   "latest_known_change": {
-    "date": "2026-12-30",
-    "commit": "f914e64eece7f3104101472b0325b6e62fa1803e",
-    "url": "https://github.com/537SONIC/537sonic.cc/commit/f914e64eece7f3104101472b0325b6e62fa1803e",
-    "message": "《十一點前睡》十四個晚上：介紹頁第 3 版，537 PLAY、放映室與 Works 一起更新 (#179)",
-    "summary_zh": "《十一點前睡》更新標題、摘要與搜尋資料，內容改列兩週、十四個晚上，可任選一天開始。作品索引維持 506 件，較上次快照增加 669 bytes、12 行。"
+    "date": "2027-01-01",
+    "commit": "f50344000d1e91dbacd10add61b25eecf86fc2f8",
+    "url": "https://github.com/537SONIC/537sonic.cc/commit/f50344000d1e91dbacd10add61b25eecf86fc2f8",
+    "message": "《惡鵝當道》七章上架：介紹頁、537 PLAY 第 56 卷、放映室第 22 卷",
+    "summary_zh": "新增成大 DBA 的 29 頁投影講義與七章遊戲《惡鵝當道》，並更新遊戲室的收錄數。作品索引由 506 件增至 508 件，增加 9,533 bytes、218 行。"
   },
   "baseline": {
     "captured_at": "2026-10-23",
@@ -562,10 +562,10 @@
     },
     {
       "path": "works/works-index.json",
-      "blob_sha": "b2394e9f048bf670f7c337e73dc8f5ab1172f3c9",
-      "bytes": 2858950,
-      "lines": 48074,
-      "item_count": 506
+      "blob_sha": "a646a0522d6d14ab1cbfb094566681609b7eff33",
+      "bytes": 2868483,
+      "lines": 48292,
+      "item_count": 508
     }
   ],
   "history": [
@@ -2395,10 +2395,25 @@
           "url": "https://github.com/537SONIC/537sonic.cc/commit/f914e64eece7f3104101472b0325b6e62fa1803e"
         }
       ]
+    },
+    {
+      "checked_at": "2027-01-01T23:38:57+08:00",
+      "title": "成大 DBA 講義和《惡鵝當道》入列",
+      "summary": "作品索引由 506 件增至 508 件。成大 DBA 的《從初稿到投稿》上架 29 頁投影講義，《惡鵝當道》也入列，七章都能直接選，章末還有一份依照目擊事件排出的老街日報。遊戲室的索引從 26 款遊戲、41 個版本增至 27 款、42 個版本。整份索引增加 9,533 bytes、218 行。翻完投影講義，還能順道看看那隻鵝今天上了哪一條新聞。",
+      "url": "https://github.com/537SONIC/537sonic.cc/commit/f50344000d1e91dbacd10add61b25eecf86fc2f8",
+      "changes": [
+        {
+          "path": "works/works-index.json",
+          "old_sha": "b2394e9f048bf670f7c337e73dc8f5ab1172f3c9",
+          "new_sha": "a646a0522d6d14ab1cbfb094566681609b7eff33",
+          "summary": "逐筆比較臺北時間 1 月 1 日首末的完整索引，作品由 506 件增至 508 件，新增 2 件、移除 0 件、更新 1 件。新增〈從初稿到投稿：重新讀懂自己的個案〉，是成大 DBA 管理與實務發表專題（3/3）的 29 頁投影講義，收錄《穆欣牙醫》教學指引 v3.2、ClassVote 投票結果與約 15 分鐘的發表準備。新增《惡鵝當道》，是可直接選玩七章的 3D 手繪遊戲，章末日報依目擊事件編排。「537 PLAY × 537 TV｜SONIC 遊戲室」更新 summary、searchKeywords、searchText。摘要由 26 款遊戲、41 個版本改為 27 款、42 個版本，搜尋資料加入「惡鵝當道」。索引版本由 2026.12.30 改為 2027.01.01，generatedAt 更新為 2027-01-01T23:14:26+08:00。檔案由 2,858,950 增至 2,868,483 bytes（+9,533），由 48,074 增至 48,292 行（+218）。",
+          "url": "https://github.com/537SONIC/537sonic.cc/commit/f50344000d1e91dbacd10add61b25eecf86fc2f8"
+        }
+      ]
     }
   ],
   "current_snapshot": {
-    "captured_at": "2026-12-31",
+    "captured_at": "2027-01-02",
     "homepage": {
       "path": "index.html",
       "blob_sha": "834bb3413fc6c2eb9629955d9ef1369af54d62b8",
@@ -2425,10 +2440,10 @@
     },
     "works_index": {
       "path": "works/works-index.json",
-      "blob_sha": "b2394e9f048bf670f7c337e73dc8f5ab1172f3c9",
-      "bytes": 2858950,
-      "lines": 48074,
-      "item_count": 506
+      "blob_sha": "a646a0522d6d14ab1cbfb094566681609b7eff33",
+      "bytes": 2868483,
+      "lines": 48292,
+      "item_count": 508
     },
     "ga4": {
       "property_name": "537sonic.cc",
